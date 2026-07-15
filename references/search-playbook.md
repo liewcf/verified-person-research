@@ -83,7 +83,6 @@ site:crunchbase.com "<Name>"
 "<Name>" award OR "40 under 40" OR "power list"
 site:<company-domain> "<Name>"          ← their employer's own About/team/leadership page
 "<Name>" quoted OR "said" <industry topic>
-"<Name>" obituary OR memoriam <family surname>   ← only where it bears on the story; handle with care
 ```
 
 Company About pages and press releases are **Self-reported** evidence, not Confirmed — the company
@@ -105,11 +104,11 @@ site:substack.com "<Name>"
 site:github.com "<Name>"                    ← the README and bio, plus commit history dates
 "<Name>" blog OR newsletter <employer>
 site:x.com "<Name>"  /  site:twitter.com "<Name>"
-"<Name>" "my first job" OR "growing up" OR "when I was"
+"<Name>" "my first job" OR "joining" OR "transitioned to"
 ```
 
-`"<Name>" "growing up"` and similar first-person phrases are startlingly effective. People narrate
-their origins in throwaway posts.
+Professional first-person phrases such as `"<Name>" "my first job"` can clarify documented career
+transitions. Do not search for private family or childhood explanations.
 
 **Personal sites** are gold and easy to miss. Try `<firstname><lastname>.com`, `.io`, `.dev`,
 `.me`. Many carry an unguarded "About" written years ago that says more than any press coverage.
@@ -144,16 +143,17 @@ provenance section must show its blind spots.
 
 | Source | Reality | Route around it |
 |---|---|---|
-| **LinkedIn `/in/` profile** | `www` 301s to a country subdomain, which often *does* serve a partial public profile. HTTP 999 = hard bot-block. | Follow the redirect to `my.` / `pk.` / `ae.` / `uk.linkedin.com` and fetch again. On 999, stop and ask the user to paste — retrying and trying other subdomains just returns 999. **Treat any fetched profile as a fragment, never an anchor list** (see SKILL.md, "the partial-fetch trap"). |
+| **LinkedIn `/in/` profile** | `www` 301s to a country subdomain, which often *does* serve a partial public profile. HTTP 999 = hard bot-block. | Follow the redirect to `my.` / `pk.` / `ae.` / `uk.linkedin.com` and fetch again. On 999, stop and ask the user to paste — retrying and trying other subdomains just returns 999. **Treat any fetched profile as a fragment, never an anchor list** (see SKILL.md, "Profile handling"). |
 | **LinkedIn `/posts/`** | **Not blocked the way `/in/` is** — these fetch fine even when the profile returns 999. | `site:linkedin.com/posts "<Name>"` via WebSearch, then WebFetch each hit. This is own-voice material — their announcements, their exits, their reflections — and it has salvaged an entire run where the profile was walled. Always try it when `/in/` fails. |
-| **X / Twitter** | Login wall since 2023 | Search-engine indexes, `nitter`-style mirrors, quoted screenshots in articles, and `site:x.com` in WebSearch (results still surface even when fetch fails) |
+| **X / Twitter** | Login wall since 2023 | Use `site:x.com` search only for discovery, then rely on independently accessible pages that can be opened directly. Do not use mirrors or other services to evade login or access controls; search snippets alone are not evidence. |
 | **Instagram** | Login wall on most content | Public-profile snippets via search; press coverage that embeds posts. Usually not worth much effort. |
 | **Facebook** | Mostly walled | Skip unless a specific public page is known |
 | **Medium / Substack** | Sometimes metered | Usually fetchable; try the RSS feed if the page fights you |
 | **Academic PDFs** | Often fetchable | Try the arXiv or repository mirror if the publisher blocks |
 
-Do not attempt to bypass a login, paywall, CAPTCHA, or `robots.txt`. A 403 is an answer. Write it
-down as one.
+Do not attempt to bypass a login, paywall, CAPTCHA, `robots.txt`, or other access control. Mirrors may
+not be used to evade those controls. A 403 is an answer. Record the inaccessible source, and use a
+claim only when independently accessible evidence can be opened.
 
 ---
 

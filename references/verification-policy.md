@@ -1,0 +1,43 @@
+# Verification Policy
+
+This is the authoritative evidence and Claim Confidence policy for every Research Mode and Saved
+Report. `CONTEXT.md` remains the canonical glossary.
+
+## Evidence rules
+
+- Open every page used as evidence. Search snippets and inaccessible pages are not evidence.
+- Trace material secondary claims to their underlying source when possible.
+- Count syndicated or derivative copies as one underlying source.
+- Treat subject-authored, employer-authored, and other interested-party claims as Self-reported until
+  independently corroborated.
+- Separate a person's documented actions from the actions of their organization.
+- Reject findings that do not match the resolved Identity Fingerprint.
+
+## Two gates
+
+Every candidate fact must clear both gates:
+
+1. **Identity Fingerprint check:** Tie each source and claim to the resolved person using a
+   distinguishing professional token beyond the name. A shared name alone never qualifies; common
+   names require multiple matching facts. Exclude anything that does not match safely.
+2. **Claim Confidence classification:** Classify each surviving claim using the evidence below.
+
+Use the canonical classifications:
+
+- **Confirmed:** Supported by an opened Independent Source or authoritative public record.
+  Consequential, controversial, or disputed claims require two Independent Sources.
+- **Probable:** Supported by one credible but non-independent source with corroborating circumstances.
+- **Self-reported:** Supported only by the subject, employer, or another interested party.
+- **Inferred:** Reasoned from established facts and visibly marked as reasoning everywhere it appears.
+- **Unverified:** Load-bearing but uncorroborated, retained only with an explicit warning.
+
+Delete candidate facts that clear neither gate. Do not disguise missing evidence with vague hedges.
+
+## Report integrity
+
+- Preserve Claim Confidence in summaries and Saved Reports. Never state a claim more strongly than its
+  body classification.
+- Require two Independent Sources for claims where an error would materially change the reader's
+  understanding, including founding roles, legal actions, controversies, and central achievements.
+- Report a disproved or unsupported public claim only when it is professionally relevant. State what
+  checking established without repeating prohibited private-family or sensitive material.
