@@ -1,0 +1,43 @@
+---
+title: Work Changelog
+description: Dated notes on changed files, deliverables, tooling, checks, and verification.
+doc_type: work_log
+status: active
+created: 2026-07-31
+updated: 2026-07-31
+tags:
+  - project-memory
+  - changelog
+  - work-log
+  - verification
+audience:
+  - agent
+  - maintainer
+related:
+  - PROJECT_CONTEXT.md
+  - DECISIONS.md
+  - TASKS.md
+---
+
+# Work Changelog
+
+## 2026-07-31
+
+- Initialized Project Memory Metadata v1 files and added concise future-agent verification rules to
+  `AGENTS.md`.
+- Reconciled the specification, seven local tickets, and 227-row historical traceability against
+  current evidence. All tickets now require maintainer triage; 03 and 05 are PASS and the remaining
+  five preserve explicit partial-proof gaps.
+- Added current observable Quick, Standard, and sequential Deep runs; opened-source audits;
+  identity, thin/inaccessible/contradictory evidence cases; safety refusals; confidence-preserving
+  Saved Reports; and deterministic filesystem evidence.
+- Corrected the quote-confidence boundary and hardened `scripts/validate.py` to verify current
+  evidence sections, 21 distinct Deep URLs, fixture/report hashes, confidence labels, and the
+  overwrite sentinel.
+- Validated repository and installed packages with the project validator and official Codex
+  validator. JSON, AST, whitespace, staged-diff, installed smoke, and exact package-parity checks
+  passed.
+- Synchronized the five reviewed package files to
+  `~/.codex/skills/verified-person-research` after explicit approval.
+- Committed and pushed the verified result to `origin/main` as `9e813c2` (`Verify and harden
+  observable skill behavior`).

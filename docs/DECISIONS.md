@@ -1,0 +1,40 @@
+---
+title: Decisions
+description: Important project, product, technical, process, or content decisions with rationale and consequences.
+doc_type: decision_log
+status: active
+created: 2026-07-31
+updated: 2026-07-31
+tags:
+  - project-memory
+  - decisions
+  - rationale
+audience:
+  - agent
+  - maintainer
+related:
+  - PROJECT_CONTEXT.md
+  - TASKS.md
+  - CHANGELOG_WORK.md
+---
+
+# Decisions
+
+## 2026-07-31
+
+- Observable evidence is graded separately from contracts. The current behavior record is
+  `.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md`; the historical
+  `raw-installed-behavior.md` suite is offline regression evidence, and `post-fix-behavior.md` is
+  contract review only.
+- Search snippets are discovery aids, never claim evidence. Every factual evaluation claim must be
+  checked against an opened source, and confidence qualification must survive body, summary, and
+  Saved Report transformations.
+- Deep Research may run sequentially without subagents. Any proposal, permission, and spawn flow is
+  a separate behavior requiring explicit user authorization before execution.
+- The package writes no report by default. Explicit safe custom paths are honored, existing files
+  are protected, and failed writes must not be reported as successful.
+- Ticket status reflects proof, not implementation appearance: all seven tickets are
+  `needs-triage`; tickets 03 and 05 have behavioral PASS, while 01, 02, 04, 06, and 07 remain
+  PARTIAL for named evidence gaps.
+- Source and installed package parity was restored only after separate user authorization. The
+  hardened result was committed and pushed to `origin/main` as `9e813c2`.

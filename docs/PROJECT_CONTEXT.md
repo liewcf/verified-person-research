@@ -1,0 +1,65 @@
+---
+title: Project Context
+description: Stable project facts, structure, workflows, resources, and constraints.
+doc_type: context
+status: stable
+created: 2026-07-31
+updated: 2026-07-31
+tags:
+  - project-memory
+  - context
+  - durable-knowledge
+audience:
+  - agent
+  - maintainer
+related:
+  - DECISIONS.md
+  - TASKS.md
+  - CHANGELOG_WORK.md
+---
+
+# Project Context
+
+## Overview
+
+- Project purpose: A Codex skill for evidence-bounded Professional Background Research on real
+  people, with explicit identity, confidence, privacy, and prohibited-use controls.
+- Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
+- Current status: v0.1 behavior and packaging are implemented, hardened, observably evaluated, and
+  published on `origin/main` at commit `9e813c2`. The installed Codex copy is synchronized.
+
+## Project Structure
+
+- `SKILL.md`: executable skill workflow and safety gates.
+- `CONTEXT.md`: canonical product terminology and research boundaries.
+- `references/`: mode, verification, search, output, Deep Research, and Saved Report contracts.
+- `evals/`: structured response and trigger evaluation inventories.
+- `scripts/validate.py`: repository/package contract and durable evidence validator.
+- `.scratch/verified-person-research/`: specification, seven local tickets, traceability, historical
+  evidence, current observable evidence, and deterministic fictional fixtures.
+- `VERIFICATION.md`: current release-evidence index and exact validation surface.
+
+## Key Workflows
+
+- Repository validation: `python3 -B scripts/validate.py`.
+- Official validation: `/usr/bin/python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py .`.
+- Installed validation: run both validators against
+  `~/.codex/skills/verified-person-research`.
+- Package parity: `diff -qr --exclude=.git --exclude=.scratch --exclude=__pycache__ . ~/.codex/skills/verified-person-research`.
+- Review method: reconcile the specification, seven local tickets, traceability matrix, current
+  observable evidence, historical evidence class, repository source, and installed copy.
+- Acceptance criteria: observable behavior must be supported by opened sources rather than search
+  snippets; contract review and narrated fixtures must remain labeled as such.
+
+## Constraints
+
+- Reports remain in chat unless saving is explicitly requested; existing files require overwrite
+  approval, and the default project-local path is `research/people/<firstname-lastname>.md`.
+- Requesting Deep Research is not permission to spawn subagents. Explicit permission is separate,
+  and sequential Deep Research is the fallback.
+- The skill prohibits contact enrichment, surveillance, protected-trait inference, Formal
+  Background Checks, applicant screening, and private-data acquisition.
+- Installed synchronization, tags, packaged releases, marketplace publication, and deployments are
+  separate authorization boundaries.
+- The project preserves upstream MIT attribution and history from
+  `andreteow/linkedin-life-story` while publishing the Codex fork through `origin`.
