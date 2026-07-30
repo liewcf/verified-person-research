@@ -69,8 +69,9 @@ talk abstract that reveals what they care about:
   single richest document in the entire research run — it usually opens with "so tell us how you got
   here", which is literally the question you are trying to answer.
 - Show notes frequently contain a bio and the episode's key beats. Cheap to fetch, high value.
-- Pull direct quotes verbatim. They are unfalsifiable and they carry the person's voice into the
-  report in a way your prose never will.
+- Pull short direct quotes accurately. They preserve the person's voice, but they remain
+  **Self-reported** evidence: a faithful quotation proves what the person said, not that every claim
+  inside the quotation is true.
 
 ## Lane 2 — Core web & press
 

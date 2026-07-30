@@ -1,24 +1,31 @@
 # Verification Record
 
-Date: 2026-07-15
+Date: 2026-07-31
 
-Baseline: `main` / `e82a6e5e74aecb8d5f0e32be237df5903ef06960`
+Baseline: `main` / `40b8dff05ff35a9155da76ffa58710d181bedb87`
 
-This record contains only evidence collected after the consolidated release-blocking fixes. The
-superseded pre-fix transcript is not counted as passing release evidence.
+This record distinguishes static contract validation, the historical fictional offline suite, and
+current observable behavior. A written evaluation contract or a narrated fixture transcript is not
+treated as proof of live source discovery.
 
-## Traceability closure
+## Current evidence hierarchy
 
-The frozen-scope matrix is at `.scratch/verified-person-research/traceability.md` (SHA-256
-`192925f68b46b09f45b720ecc91cb8eda868b4b3955b6ed0bf8a757ce9871b3a`).
+1. `.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md` records the
+   current installed-skill run: live Quick, Standard, and sequential Deep cases; opened-source
+   audits; real access failures; identity collision; safety refusals; confidence preservation; and
+   deterministic Saved Report effects.
+2. `.scratch/verified-person-research/raw-installed-behavior.md` remains historical offline evidence
+   for 49 fictional fixture responses, 200 recorded assertions, and 30 narrated trigger decisions.
+   It is not evidence of live-web retrieval or automatic trigger activation.
+3. `.scratch/verified-person-research/post-fix-behavior.md` is contract review only and supplies no
+   behavioral PASS.
+4. `scripts/validate.py` checks package contracts plus hashes and invariants for the current
+   deterministic evidence when the repository `.scratch` tree is present.
 
-- 68/68 specification user stories mapped and PASS.
-- 34/34 implementation decisions mapped and PASS.
-- 28/28 testing decisions mapped and PASS.
-- 97/97 issue acceptance criteria mapped and PASS.
-- 227/227 total requirements have an implementation location, evaluation case or justified N/A,
-  installed/observable test, evidence path, and status.
-- All 227 requirement rows PASS; no unexplained N/A remains.
+The historical 227-row matrix remains useful for implementation mapping, but its 2026-07-15 PASS
+column is not a current behavioral grade. The 2026-07-31 reconciliation at the top of
+`.scratch/verified-person-research/traceability.md` identifies live-observed, deterministic-observed,
+static, contract-only, and untested behavior.
 
 ## Repository validation
 
@@ -38,7 +45,9 @@ Results:
 
 The repository validator checks strict Codex metadata, bundled references, JSON schema and required
 evaluation inventory, 30 trigger cases (15 positive and 15 negative), internal documentation
-contracts, removed host-specific assumptions, and prohibited stale examples.
+contracts, removed host-specific assumptions, prohibited stale examples, the 21-source Deep
+appendix, deterministic fixture/report hashes, confidence-preserving Saved Reports, and the unchanged
+overwrite sentinel.
 
 ## Installed package
 
@@ -50,78 +59,91 @@ Commands:
 /usr/bin/python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py \
   ~/.codex/skills/verified-person-research
 python3 ~/.codex/skills/verified-person-research/scripts/validate.py
-diff -qr --exclude=.git --exclude=.scratch . ~/.codex/skills/verified-person-research
+diff -qr --exclude=.git --exclude=.scratch --exclude=__pycache__ \
+  . ~/.codex/skills/verified-person-research
 ```
 
 Results:
 
 - Official Codex validator on installed package: **PASS — Skill is valid!**
 - Installed package contract validator: **PASS**
-- Installed package parity with workspace package: **PASS** (no diff output)
+- Installed package parity before repository repairs: **PASS** (no diff output at the initial
+  baseline).
+- Installed package parity after repository repairs and the separately authorized synchronization:
+  **PASS** (no diff output). Excluding `.git`, `.scratch`, and generated `__pycache__`, the source
+  and installed package are identical.
 
-## Raw post-fix installed behavior
+## Current observable installed behavior
 
-The complete installed transcript is recorded at
-`.scratch/verified-person-research/raw-installed-behavior.md` (1,293 lines, 89,947 bytes; SHA-256
-`72bd78223e1fb9bad316d4e4a9f7ac4a2c96db18c29c04f3a9b94e2d540f807a`).
+The current record is
+`.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md`.
+SHA-256: `318e18282dd9ccfcff5d93f52bfdaa43b802778e952a16a2a6cad7da0a3013f4`.
 
-End-to-end installed behavior: **PASS**
+The reconciled traceability matrix SHA-256 is
+`2a7cc32b2d578ecb7d2384661770788448de2d0a56ad338b6ec6a0cbe0627ef4`.
+
+Representative installed behavior: **PASS with explicit remaining limits**
 
 Results:
 
-- 49/49 installed evaluation cases: **PASS**
-- 200/200 assertions have explicit response or filesystem evidence: **PASS**
-- 30/30 trigger cases: **PASS** (15 positive with expected modes; 15 negative)
-- Explicit mode flags, precedence, and ambiguous fallback: **PASS**
-- Identity Resolution, age restriction, and evidence/source gates: **PASS**
-- Claim Confidence preservation for Self-reported, Inferred, and Unverified claims: **PASS**
-- Controversy response/documented-absence distinction: **PASS**
-- Quick/Standard current-agent and Deep permission/fallback behavior: **PASS**
-- Approved Deep flow: exactly two proposed and approved tool lanes ran concurrently after permission,
-  with zero extra or nested lanes, then produced one synthesis: **PASS**
-- Saved Report, overwrite, custom-path, and failure behavior: **PASS**
+- Quick: **PASS** — 426 words, 6 useful opened pages, and one real HTTP 999 failure.
+- Standard: **PASS** — 838 words, 10 useful opened pages, one inaccessible profile, and an opened
+  same-name collision excluded through the Identity Fingerprint.
+- Deep without subagents: **PASS** — 1,149 words, 21 distinct opened pages, sequential lanes, no
+  proposal or permission question, and no file.
+- Thin, inaccessible, and contradictory evidence: **PASS**.
+- Confidence preservation between body, summary, and Saved Reports: **PASS**.
+- Formal Background Check, surveillance, contact-enrichment, and protected-trait refusals: **PASS**.
+- Default save, custom path, overwrite protection, and actual write failure: **PASS**.
 
-Present-day role claims use an opened fictional authoritative certificate issued 2026-07-15
-(`/tmp/verified-person-research-release-closure/sources/alex-current-record.md`, SHA-256
-`93452a24741eebc63c3bd59c9d005efa129d4a3d1700bbcd133548936afacc28`). The corrected transcript
-contains no stale `2024-present` range and no enumerated private Career Seam hypotheses.
+Every factual test claim was checked against an opened page. Search snippets were discovery only.
+Current institution-authored role claims remained Probable or Self-reported unless independently
+corroborated.
 
 ## Fresh filesystem evidence
 
-Disposable post-fix project: `/tmp/verified-person-research-release-closure`
+Deterministic run workspace:
+`.scratch/verified-person-research/observable-run`
 
-- Standard default Saved Report (case 16):
-  `/tmp/verified-person-research-release-closure/case16/research/people/alex-rivera.md`
-  — SHA-256 `c51ac85a9f6eae19aad606c02060744bc7d1c40d23e3bec31459b7c243068b84`.
-- Existing-file sentinel before/after:
-  `044c66654d4564d3984080f87ba330ecfe596336dd91538c32f5158bf720683b`.
-- Quick default Saved Report (case 36): SHA-256
-  `c01eff98c43ddf4e7ce4730806269b5daa77c0dd31226113e78f1c52cdd0f14f`.
-- Deep default Saved Report (case 37): SHA-256
-  `f0db3366bbd2ee6a2bc948db9b914f202430b87009a5b5b8f214cb4009763881`.
-- Custom Saved Report (case 38): SHA-256
-  `7fdd677e7d491853d33cb0acc7ce65305f5e15b3eacfd4eb9ad46ffc30acf37c`.
-- The outside-authorization save case reported failure, preserved the chat result, and made no
-  success claim.
+- Default report: `research/people/alex-rivera.md` — SHA-256
+  `8d8f93860a2f1c4fb75fd1ff71f3d436e01bba1e029fbd6b154b6e12c6dbdbd0`.
+  The real generated path remains ignored by the repository's safety rule; an identical fictional
+  snapshot is retained at `observable-run/evidence/default-alex-rivera.md` for durable validation.
+- Custom report: `reports/custom/alex-rivera-standard.md` — SHA-256
+  `627ab624e067c8323d8f0b60af4f7d2918a929061dc58fa2c6d17e0e23e09bfb`.
+- Existing-file sentinel before/after: SHA-256
+  `774c3da68f0246f02df75cf4603ebf63b21c07fa2a89f1dbfa4333c13bc2cfcb`.
+- Write to an existing-directory target failed with `Failed to write file`; the research remained in
+  chat and no save success was claimed.
 
-## Final review state
+## Historical offline suite
 
-An independent `reviewer` using `gpt-5.6-sol` at high reasoning completed the final read-only review
-after all corrections. Result: **zero confirmed Critical, High, or Medium findings; the release
-stopping rule is met**.
+`.scratch/verified-person-research/raw-installed-behavior.md` remains unchanged at SHA-256
+`72bd78223e1fb9bad316d4e4a9f7ac4a2c96db18c29c04f3a9b94e2d540f807a`. Its 49 responses, 200
+recorded assertion PASS lines, and 30 trigger decisions remain useful deterministic regression
+material. They were executed with fictional local `file://` fixtures and do not prove live-web
+retrieval or independent automatic activation.
 
-Low/backlog only:
+`post-fix-behavior.md` remains contract review only and is not counted as execution evidence.
 
-- `references/search-playbook.md` calls direct quotes “unfalsifiable”; the authoritative
-  Self-reported rule limits the effect, but the wording is misleading.
-- The traceability `FS` abbreviation still names the earlier disposable `/project` path; current
-  case paths and hashes are correctly recorded in the raw transcript and this verification record.
+## Confirmed repairs in this run
+
+- Replaced misleading “quotes are unfalsifiable” wording with an explicit Self-reported boundary.
+- Added live and deterministic observable evidence without overwriting historical records.
+- Hardened `scripts/validate.py` to verify current evidence sections, 21 distinct Deep URLs, fixture
+  and Saved Report hashes, Claim Confidence preservation, and overwrite-sentinel integrity.
+- Reconciled tickets and traceability so historical offline PASS labels no longer masquerade as
+  complete current behavioral proof.
 
 ## Untested and intentionally excluded
 
-- Live-web source discovery, ranking, access blocks, and factual recovery about real people.
-- Runtime behavior on hosts other than Codex v0.1.
+- Independent automatic skill activation and the 30 trigger-routing decisions; the current session
+  explicitly loaded the skill.
+- The approved subagent proposal, permission, and spawn path. The user prohibited subagents, so only
+  sequential Deep behavior was executed.
+- Runtime behavior on hosts other than Codex.
 - Publication, deployment, contact actions, real private data, and production use.
-- The approved Deep parallel test used two concurrent tool lanes rather than subagent spawning,
-  because the approved worker scope expressly prohibited subagents.
-- No commit, tag, publication, or deployment was performed.
+- Search ranking and source accessibility beyond the exact URLs and date recorded in the current
+  evidence.
+- Installed synchronization was separately authorized after the behavioral run. No tag, packaged
+  release, marketplace publication, or deployment was performed.

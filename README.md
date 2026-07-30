@@ -214,8 +214,17 @@ python3 scripts/validate.py
 ```
 
 The check validates skill metadata, bundled references, evaluation JSON, internal documentation
-contracts, and the absence of removed upstream/runtime assumptions. Run it against the exact package
-directory you intend to install; no external installation is performed by the check.
+contracts, and the absence of removed upstream/runtime assumptions. In a repository checkout with
+the tracked `.scratch/verified-person-research/` evidence tree, it also verifies the current
+deterministic fixture/report hashes, Saved Report confidence preservation, overwrite sentinel, and
+the 21-source Deep appendix. Run it against the exact package directory you intend to install; no
+external installation is performed by the check.
+
+The current representative execution record is
+`.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md`. It contains live
+Quick, Standard, and sequential Deep cases, opened-page source audits, real access failures, a real
+same-name collision, prohibited-use refusals, and deterministic save/overwrite/failure effects. It
+also states what remains untested; method-based fixtures are not presented as live-web proof.
 
 ## Evals
 
@@ -225,6 +234,9 @@ Claim Confidence classification, Identity Resolution, Identity Fingerprint match
 subagent control, privacy boundaries, Saved
 Report behavior, and edge cases — rather than whether it recovered specific facts about specific
 people. This makes them portable across subjects.
+
+The JSON files are evaluation definitions, not an automatic runner. Repository validation proves
+their structure and required inventory; observable behavior requires a separate recorded execution.
 
 ---
 

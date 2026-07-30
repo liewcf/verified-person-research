@@ -57,7 +57,11 @@ resolve to Quick.
 ### Verification
 
 - `python3 scripts/validate.py` validates the repository package, metadata, references, evaluation
-  JSON, and documentation contracts before release.
+  JSON, documentation contracts, and—when the tracked repository evidence is present—the current
+  deterministic artifact hashes and confidence invariants.
+- The 2026-07-31 observable record adds live Quick, Standard, and sequential Deep cases with opened
+  sources plus deterministic save, overwrite, and failure effects. Automatic trigger activation and
+  the actual subagent permission/spawn path remain explicitly untested.
 
 ### Evaluations
 

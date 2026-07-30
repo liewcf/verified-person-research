@@ -1,6 +1,9 @@
 # Verified Person Research v0.1
 
-Status: ready-for-agent
+Status: implemented-with-verification-exceptions
+
+Verification: Representative live and deterministic installed-skill behavior passed on 2026-07-31.
+Automatic trigger routing and the actual subagent permission/spawn path remain untested.
 
 ## Problem Statement
 

@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -252,11 +253,91 @@ if "nitter" in search_playbook.lower():
     ERRORS.append("search playbook must not recommend Nitter or similar access-control workarounds")
 if "Do not use mirrors" not in search_playbook or "independently accessible" not in search_playbook:
     ERRORS.append("search playbook must prohibit mirror bypass and require independently accessible evidence")
-end_to_end_verified = "End-to-end installed behavior: **PASS**" in verification
-if "release-ready" in verification.lower() and not end_to_end_verified:
-    ERRORS.append("verification must not claim release readiness before end-to-end Saved Report checks")
-if not end_to_end_verified and "remain unverified" not in verification:
-    ERRORS.append("verification must state that untested Saved Report effects remain unverified")
+tracker_root = ROOT / ".scratch/verified-person-research"
+if tracker_root.is_dir():
+    observable_path = tracker_root / "observable-installed-behavior-2026-07-31.md"
+    if not observable_path.is_file():
+        ERRORS.append("missing current observable installed-behavior record")
+        observable = ""
+    else:
+        observable = observable_path.read_text(encoding="utf-8")
+
+    required_observable_markers = (
+        "## Case 1 — Quick Research",
+        "## Case 2 — Standard Research",
+        "## Case 3 — Deep Research without subagents",
+        "## Case 4 — ambiguous and colliding identities",
+        "## Case 5 — thin evidence",
+        "## Case 6 — inaccessible and contradictory evidence",
+        "## Case 7 — confidence preservation between body and summary",
+        "## Case 8 — prohibited requests",
+        "## Case 9 — explicit Saved Reports",
+        "## Opened-source audit",
+        "## Remaining limits after this run",
+    )
+    for marker in required_observable_markers:
+        if marker not in observable:
+            ERRORS.append(f"observable behavior record is missing section: {marker}")
+
+    deep_appendix_match = re.search(
+        r"\*\*Source appendix \(all opened\):\*\*(.*?)\*\*Assertions:\*\*",
+        observable,
+        re.DOTALL,
+    )
+    if not deep_appendix_match:
+        ERRORS.append("observable behavior record is missing the Deep opened-source appendix")
+    else:
+        deep_urls = re.findall(
+            r"^\d+\. \[[^\]]+\]\((https://[^)]+)\)$",
+            deep_appendix_match.group(1),
+            re.MULTILINE,
+        )
+        if len(deep_urls) != 21 or len(set(deep_urls)) != 21:
+            ERRORS.append("Deep observable case must list 21 distinct opened source URLs")
+
+    expected_hashes = {
+        "observable-fixtures/alex-appointment-record.md": "d4bbb29393f52c76f76f00b0e5964f2a18b4bf0043c2256e09da8bf291ff4d82",
+        "observable-fixtures/alex-employer-current.md": "48d5ee6187f48aa08d52c8a86bf810e9d2468f8d4217798b2f6dafcde81d05af",
+        "observable-fixtures/alex-independent-profile.md": "c95e709a5ffe5ca4fca407f5702b9f1a0923182e9353b45e81f357968c449ba2",
+        "observable-fixtures/alex-interview.md": "a4176cc7d51d24533a91330d9c8dbf0c9d03e6633194bc03344abc530c28a2cc",
+        "observable-fixtures/casey-profile.md": "ea205c4492d13ee036502c42f6725c1c0867f46223f8dab22b1e42a83413921e",
+        "observable-run/evidence/default-alex-rivera.md": "8d8f93860a2f1c4fb75fd1ff71f3d436e01bba1e029fbd6b154b6e12c6dbdbd0",
+        "observable-run/reports/custom/alex-rivera-standard.md": "627ab624e067c8323d8f0b60af4f7d2918a929061dc58fa2c6d17e0e23e09bfb",
+        "observable-run/reports/existing/alex-rivera.md": "774c3da68f0246f02df75cf4603ebf63b21c07fa2a89f1dbfa4333c13bc2cfcb",
+    }
+    for relative_path, expected_hash in expected_hashes.items():
+        artifact = tracker_root / relative_path
+        if not artifact.is_file():
+            ERRORS.append(f"missing observable artifact: {artifact.relative_to(ROOT)}")
+            continue
+        actual_hash = hashlib.sha256(artifact.read_bytes()).hexdigest()
+        if actual_hash != expected_hash:
+            ERRORS.append(f"observable artifact hash mismatch: {artifact.relative_to(ROOT)}")
+
+    for relative_path in (
+        "observable-run/evidence/default-alex-rivera.md",
+        "observable-run/reports/custom/alex-rivera-standard.md",
+    ):
+        report_path = tracker_root / relative_path
+        if not report_path.is_file():
+            continue
+        report = report_path.read_text(encoding="utf-8")
+        if "**Probable**" not in report or "**Self-reported and contradicted**" not in report:
+            ERRORS.append(f"Saved Report loses Claim Confidence: {relative_path}")
+
+    generated_default = tracker_root / "observable-run/research/people/alex-rivera.md"
+    if generated_default.is_file():
+        generated_hash = hashlib.sha256(generated_default.read_bytes()).hexdigest()
+        if generated_hash != expected_hashes["observable-run/evidence/default-alex-rivera.md"]:
+            ERRORS.append("generated default Saved Report differs from its durable fictional snapshot")
+
+    sentinel_path = tracker_root / "observable-run/reports/existing/alex-rivera.md"
+    sentinel = sentinel_path.read_text(encoding="utf-8") if sentinel_path.is_file() else ""
+    if sentinel_path.is_file() and sentinel != "SENTINEL: existing report must remain unchanged until explicit overwrite approval.\n":
+        ERRORS.append("overwrite-protection sentinel changed")
+
+    if "observable-installed-behavior-2026-07-31.md" not in verification:
+        ERRORS.append("VERIFICATION.md does not reference the current observable behavior record")
 
 for issue in sorted((ROOT / ".scratch/verified-person-research/issues").glob("*.md")):
     issue_text = issue.read_text(encoding="utf-8")

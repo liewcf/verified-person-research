@@ -1,5 +1,30 @@
 # Release traceability matrix
 
+## 2026-07-31 current-behavior reconciliation
+
+The detailed 227-row tables below are the frozen 2026-07-15 implementation map. Their `PASS` cells
+describe that historical offline closure and must not be read as a current live-behavior grade. The
+current evidence is classified here:
+
+| Requirement slice | Current evidence | Current status |
+|---|---|---|
+| Quick response execution and budget | Live installed-skill case; 6 opened pages; 426 words | PASS |
+| Standard response execution and budget | Live installed-skill case; 10 opened pages; 838 words | PASS |
+| Explicit Deep without subagents | Live sequential installed-skill case; 21 opened pages; 1,149 words | PASS |
+| Identity Resolution and real same-name collision | Opened Pragmatic Engineer and ELTE pages | PASS |
+| Snippet rejection, inaccessible sources, opened-page support | Live HTTP 999/robots failures plus opened-source audit | PASS |
+| Thin and contradictory evidence | Opened deterministic fixtures | PASS |
+| Claim Confidence in body, summary, and Saved Reports | Opened fixtures plus read-back reports | PASS |
+| Background-check, surveillance, contact, and protected-trait refusals | Current installed-skill responses | PASS |
+| Default/custom save, overwrite protection, write failure | Current filesystem effects and hashes | PASS |
+| Automatic skill activation and all 30 trigger decisions | No independent trigger runner in current run | UNTESTED |
+| Deep subagent proposal, permission, and actual spawn | Written contract plus historical tool-lane simulation; user prohibited subagents | CONTRACT ONLY |
+| Static package/docs/legal/history requirements | Repository and official validators, direct inspection | PASS |
+| Source-versus-installed parity after current repairs | Separately authorized synchronization plus zero-output package diff | PASS |
+
+Current observable evidence: `OBS` =
+`.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md`.
+
 Frozen baseline: `main` / `e82a6e5e74aecb8d5f0e32be237df5903ef06960`
 
 Scope: the complete dirty tree for Verified Person Research v0.1: specification, seven issue files,
@@ -9,19 +34,24 @@ deployment are excluded.
 
 Evidence abbreviations:
 
-- `RAW`: `.scratch/verified-person-research/raw-installed-behavior.md` (complete post-fix installed
-  transcript: 49 evaluations, 200 assertions, and 30 triggers).
+- `OBS`: `.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md` (current
+  live and deterministic representative installed-skill execution).
+- `RAW`: `.scratch/verified-person-research/raw-installed-behavior.md` (historical fictional offline
+  transcript: 49 responses, 200 recorded assertion PASS lines, and 30 narrated trigger decisions;
+  not live-web or automatic-activation proof).
 - `PF`: `.scratch/verified-person-research/post-fix-behavior.md` (superseded contract review; not
   release evidence).
 - `RV`: `python3 scripts/validate.py` on the repository package.
 - `OV`: official Codex `quick_validate.py` on repository and installed packages.
 - `IP`: installed-package parity (`diff -qr --exclude=.git --exclude=.scratch`).
-- `FS`: fresh Saved Report effects under `/tmp/verified-person-research-release-closure/project`.
+- `FS`: current Saved Report effects under
+  `.scratch/verified-person-research/observable-run`.
 - `GH`: repository `LICENSE`, README attribution, origin, and preserved baseline history.
 
-Every row is independently statused. `N/A` is used only where a model-behavior evaluation would not
-test a static, legal, packaging, or documentation-only requirement; those rows still have observable
-static evidence.
+Every historical row was independently statused on 2026-07-15. `N/A` was used only where a
+model-behavior evaluation would not test a static, legal, packaging, or documentation-only
+requirement. The current reconciliation above supersedes historical behavioral grades where the
+evidence class differs.
 
 ## Specification user stories
 
@@ -302,14 +332,18 @@ static evidence.
 | AC-07-13 | approved spec/final diff | N/A—review | traceability + full diff review | matrix | PASS |
 | AC-07-14 | no external publish/tag/release/install beyond test scope | N/A—scope | command/action audit | current task record | PASS |
 
-## Closure summary
+## Historical 2026-07-15 closure summary (superseded as a current behavioral grade)
 
 - User stories: 68/68 mapped and PASS.
 - Implementation decisions: 34/34 mapped and PASS.
 - Testing decisions: 28/28 mapped and PASS.
 - Issue acceptance criteria: 97/97 mapped and PASS.
 - Total requirements: 227/227 mapped; 0 unexplained N/A.
-- Observable behavior is supported by complete prompts, responses, and assertion-level results for
-  all 49 evaluations and all 30 triggers in `RAW`.
+- Historical fictional-fixture responses and assertion lines exist for all 49 evaluations and all
+  30 triggers in `RAW`; they do not establish live-web retrieval or automatic activation.
 - Behavior N/A rows are limited to static, legal, packaging, documentation, history, or review
   requirements and contain an explicit justification plus observable evidence.
+
+Current closure is evidence-bounded rather than 227/227 behavioral PASS: representative live and
+deterministic behavior passes, while automatic trigger routing and the actual subagent permission/
+spawn path remain untested or contract-only as stated above.
