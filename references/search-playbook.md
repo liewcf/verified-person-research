@@ -164,8 +164,10 @@ You will hit this constantly. The tools, in order of strength:
 
 1. **Co-occurring fingerprint tokens.** Does the article mention the employer, the school, the city,
    the co-founder? One match is suggestive; two is strong.
-2. **Timeline coherence.** A 2012 article about a "20-year veteran" cannot be your subject if their
-   first degree was in 2014.
+2. **Timeline coherence.** Check apparent conflicts against documented professional dates. A 2012
+   article about a "20-year veteran" and a first degree in 2014 can describe the same person: a
+   degree may follow substantial work experience. Treat this as a question to corroborate, not an
+   identity exclusion; do not infer career start or age from graduation dates.
 3. **Photograph.** If the source carries a picture and you have the profile photo, compare.
 4. **Field.** A Sarah Chen who is a paediatric oncologist is not the Sarah Chen who runs growth at a
    fintech — unless a seam says she retrained, which is exactly the kind of thing you should check

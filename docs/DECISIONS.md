@@ -4,7 +4,7 @@ description: Important project, product, technical, process, or content decision
 doc_type: decision_log
 status: active
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-08
 tags:
   - project-memory
   - decisions
@@ -19,6 +19,16 @@ related:
 ---
 
 # Decisions
+
+## 2026-09-08
+
+- Preserve Probable as distinct from Self-reported: require explicit corroborating circumstances
+  supported by opened evidence, and explain the remaining uncertainty. Repeated interested-party
+  claims alone do not qualify; an independently documented past appointment may support, but does
+  not confirm, current continuation.
+- Downgrade the fictional founding example to Self-reported using its own-voice source rather than
+  imply that it meets the two-independent-source threshold.
+- Graduation dates alone cannot exclude an identity or establish career start or age.
 
 ## 2026-07-31
 

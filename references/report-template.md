@@ -174,7 +174,7 @@ when the evidence does not establish a Professional Theme.
 | 2011–2015 | BA Economics, University of Michigan | Self-reported | [1] |
 | 2015–2019 | Goldman Sachs — Analyst → VP | Confirmed | [1][4] |
 | 2019–2020 | *No public source explains the transition between established anchors; this is a Career Seam, not evidence of a cause.* | — | — |
-| 2020– | Founder, Ovenbird Bakery | Confirmed | [2][7] |
+| 2020– | Founder, Ovenbird Bakery | Self-reported | [2] |
 
 Show documented intervals between established anchors as rows. Missing profile content alone is not
 evidence of a gap or a life event.

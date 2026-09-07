@@ -4,7 +4,7 @@ description: Dated notes on changed files, deliverables, tooling, checks, and ve
 doc_type: work_log
 status: active
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-08
 tags:
   - project-memory
   - changelog
@@ -20,6 +20,16 @@ related:
 ---
 
 # Work Changelog
+
+## 2026-09-08
+
+- Clarified confidence guidance in `CONTEXT.md` and `references/verification-policy.md`.
+- Corrected the founding example in `references/report-template.md` and the degree-date identity
+  heuristic in `references/search-playbook.md`.
+- Updated project records and the verification index to distinguish these local contract fixes from
+  historical observable behavior. Installed synchronization and live behavioral reruns remain pending.
+- Project validator, official Codex validator, and `git diff --check` passed; reviewed the final diff
+  for scope and consistency. No live research behavior was claimed from these static checks.
 
 ## 2026-07-31
 

@@ -1,5 +1,20 @@
 # Verification Record
 
+## 2026-09-08 local contract fixes
+
+Clarified the Probable exception, downgraded the fictional founding example, and removed the
+degree-date identity exclusion. These are contract corrections; the historical behavior results
+below do not establish execution of the revised instructions. Live behavioral reruns and installed
+synchronization have not been performed. The installed copy is currently under
+`~/.agents/skills/verified-person-research`; the historical `~/.codex/skills/verified-person-research`
+path is absent.
+
+Validation: `python3 -B scripts/validate.py`, the official Codex `quick_validate.py`, and
+`git diff --check` passed. Manual contract review checked the three corrected rules; this is not
+an observable agent-behavior PASS.
+
+## Historical verification — 2026-07-31
+
 Date: 2026-07-31
 
 Baseline: `main` / `40b8dff05ff35a9155da76ffa58710d181bedb87`

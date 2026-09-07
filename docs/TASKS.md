@@ -4,7 +4,7 @@ description: Current tasks, blockers, verification state, and recommended next a
 doc_type: task_state
 status: active
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-08
 tags:
   - project-memory
   - tasks
@@ -19,6 +19,13 @@ related:
 ---
 
 # Tasks
+
+## 2026-09-08 review fixes
+
+- [x] Clarify the Probable exception, downgrade the founding example, and remove degree-date exclusion.
+- [ ] Exercise the revised confidence and mature-student cases in observable behavioral runs.
+- [ ] Synchronize the installed package only if separately authorized; repository changes currently
+  differ from `/Users/cheonfongliew/.agents/skills/verified-person-research`.
 
 ## Recommended Next Action
 

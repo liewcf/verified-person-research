@@ -8,8 +8,12 @@ Report. `CONTEXT.md` remains the canonical glossary.
 - Open every page used as evidence. Search snippets and inaccessible pages are not evidence.
 - Trace material secondary claims to their underlying source when possible.
 - Count syndicated or derivative copies as one underlying source.
-- Treat subject-authored, employer-authored, and other interested-party claims as Self-reported until
-  independently corroborated.
+- Treat subject-authored, employer-authored, and other interested-party claims as Self-reported by
+  default. Use Probable only when specific corroborating circumstances are supported by opened
+  evidence; identify those circumstances and explain what remains unconfirmed. Repetition across
+  interested-party pages alone is not corroboration. For example, an independently documented past
+  appointment can support Probable continuation reported by a current employer page, but does not
+  independently confirm that the person still holds the role.
 - Separate a person's documented actions from the actions of their organization.
 - Reject findings that do not match the resolved Identity Fingerprint.
 

@@ -64,6 +64,8 @@ _Avoid_: Widely repeated, appears credible
 
 **Probable**:
 A claim supported by one credible but non-independent source together with corroborating circumstances, without enough independent evidence to be Confirmed.
+The circumstances must be specific, supported by opened evidence, and stated in the report;
+repetition across interested-party pages alone does not qualify.
 _Avoid_: Confirmed, likely true
 
 **Self-reported**:

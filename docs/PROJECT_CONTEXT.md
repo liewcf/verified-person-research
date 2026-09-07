@@ -4,7 +4,7 @@ description: Stable project facts, structure, workflows, resources, and constrai
 doc_type: context
 status: stable
 created: 2026-07-31
-updated: 2026-07-31
+updated: 2026-09-08
 tags:
   - project-memory
   - context
@@ -26,7 +26,9 @@ related:
   people, with explicit identity, confidence, privacy, and prohibited-use controls.
 - Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
 - Current status: v0.1 behavior and packaging are implemented, hardened, observably evaluated, and
-  published on `origin/main` at commit `9e813c2`. The installed Codex copy is synchronized.
+  published on `origin/main` at commit `9e813c2`. Local review fixes dated 2026-09-08 now differ
+  from the installed copy at `~/.agents/skills/verified-person-research`; synchronization requires
+  separate authorization. The historical `~/.codex/skills/verified-person-research` path is absent.
 
 ## Project Structure
 
