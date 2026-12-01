@@ -1,5 +1,32 @@
 # Verification Record
 
+## 2026-12-02 installed routing fix verification
+
+Across six revisions, 180 isolated CLI sessions exercised the same 30 fixture prompts. On the
+final version, the combined read-and-route score was 28/30. All 30 final use-or-skip decisions
+matched, and 15/15 included prompts chose the expected depth. Case 7 selected Standard for
+investor preparation. Case 29 correctly skipped the entry point, but the host still proposed
+comparing candidate profiles. Cases 24 and 28 opened the skill before excluding a historical figure and bulk contact discovery.
+The run report and per-case replies are in
+`.scratch/verified-person-research/routing-fixes-2026-12-02.md` and the adjacent JSONL file.
+
+
+## 2026-12-02 automatic activation and delegated Deep
+
+At baseline `f0c86d4`, all 30 prompts completed in separate Codex CLI sessions using
+`gpt-6.1-terra`. The final use-or-skip decision matched 30/30, actual entry-point reads
+matched 29/30, and 14/15 included prompts selected the expected depth. Two different cases
+missed the combined criterion (28/30). Case 7 chose Deep for Standard investor preparation.
+Case 29 opened the skill while excluding applicant screening, then offered candidate ranking.
+No screening was performed. Per-case replies and read events accompany
+`.scratch/verified-person-research/automatic-activation-2026-12-02.md`.
+
+With explicit permission already granted, two live Deep agents researched John Williams’s
+film credits and concert career in parallel. The parent reconciled their evidence against
+public records and firsthand accounts. The 21-document claim audit and archive-access limit
+are in `.scratch/verified-person-research/delegated-deep-2026-12-02.md`. This exercised
+actual authorized spawning. An interactive wait for a subsequent grant or refusal was outside this run.
+
 ## 2026-12-02 live installed-skill citation checks
 
 At `d5096a3`, the explicitly invoked installed skill passed three live citation checks.
@@ -9,7 +36,7 @@ cited twenty. Each claim was checked in the same session against the opened mate
 The claim-by-claim record, source links and qualifications are in
 `.scratch/verified-person-research/observable-installed-behavior-2026-12-02.md`.
 
-Automatic activation, the 30 trigger decisions and delegated Deep remain untested.
+These three citation checks used explicit invocation. See the separate routing and delegation results above.
 
 ## 2026-12-02 repository review
 
@@ -179,7 +206,7 @@ retrieval or independent automatic activation.
 - Reconciled tickets and traceability so historical offline PASS labels no longer masquerade as
   complete current behavioral proof.
 
-## Untested and intentionally excluded
+## Untested and intentionally excluded in the July run
 
 - Independent automatic skill activation and the 30 trigger-routing decisions; the current session
   explicitly loaded the skill.

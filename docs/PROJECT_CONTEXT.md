@@ -27,7 +27,11 @@ related:
 - Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
 - Current source: reviewed v0.1 workflow and validator. December verification covers live Quick,
   Standard and sequential Deep citation checks on the installation at `d5096a3`, plus separate
-  offline source-skill checks. July results are historical.
+  offline source-skill checks. At `f0c86d4` the installed workflow was also tested across
+  30 isolated CLI routing sessions and a pre-authorized two-agent Deep run. See
+  [verification](../VERIFICATION.md) for the baseline and the repeated installed reruns.
+  The skill description guides discovery. The host controls the reply on excluded requests.
+  July results are historical.
   The active installation at `~/.agents/skills/verified-person-research` matched the source after
   the authorized 2026-12-02 sync.
 

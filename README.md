@@ -88,11 +88,12 @@ give me the full life story on this person --deep                → Deep
 | "who is X?" "what's X's background?" no flag | Quick (default) |
 | "research X" with a LinkedIn URL, no flag | Quick (default) |
 | "brief me on X before my meeting/call/podcast" | Standard |
+| Check a founder’s track record, shipped work and setbacks before investing | Standard |
 | "verify X's claim about..." "--standard" | Standard |
 | "full life story" "complete dossier" "--deep" | Deep |
-| "--quick" on anything | Quick (flag overrides) |
-| "--standard" on anything | Standard (flag overrides) |
-| "--deep" on anything | Deep (flag overrides) |
+| "--quick" on an eligible request | Quick (flag overrides) |
+| "--standard" on an eligible request | Standard (flag overrides) |
+| "--deep" on an eligible request | Deep (flag overrides) |
 
 ### LinkedIn handling
 
@@ -174,8 +175,8 @@ deterministic fixture/report hashes, Saved Report confidence preservation, overw
 the 21-source Deep appendix. Run it against the exact package directory you intend to install; no
 external installation is performed by the check.
 
-The verification record lists the December live citation checks for all three modes, the offline
-fixture checks, the historical July runs and the remaining gaps. [Verification record](VERIFICATION.md)
+The verification record covers the December citation checks, all 30 automatic routing cases,
+the two-agent Deep run, offline fixtures and historical results. [Verification record](VERIFICATION.md)
 
 ## Evals
 

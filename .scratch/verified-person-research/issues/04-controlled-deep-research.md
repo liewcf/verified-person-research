@@ -29,3 +29,7 @@ Verification: PARTIAL on 2026-07-31; sequential Deep passes, authorized subagent
 Explicit Deep Research ran sequentially without proposing subagents, opened 21 distinct useful
 pages, produced 1,149 words, preserved conflicts and confidence, and created no file. The user
 prohibited subagents, so actual lane proposal, separate permission, and spawning remain contract-only.
+
+## 2026-12-02 follow-up
+
+Two pre-authorized agents returned opened-source evidence. An interactive grant or refusal after the proposal remains untested here. See the [Deep evidence](../delegated-deep-2026-12-02.md).

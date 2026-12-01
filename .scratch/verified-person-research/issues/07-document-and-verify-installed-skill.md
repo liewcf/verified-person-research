@@ -29,3 +29,8 @@ Repository and installed packages validate independently, and the separately aut
 synchronization has zero package diff. Live representative Quick, Standard, sequential Deep,
 identity, source, confidence, refusal, and Saved Report checks pass. Automatic trigger activation
 and the actual subagent permission/spawn path remain untested.
+
+## 2026-12-02 follow-up
+
+All 30 routing cases ran, with two combined misses. Two Deep research agents ran with advance permission. See the [routing evidence](../automatic-activation-2026-12-02.md) and [Deep evidence](../delegated-deep-2026-12-02.md).
+See the [subsequent installed reruns](../routing-fixes-2026-12-02.md) for the current grade.

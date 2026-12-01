@@ -35,3 +35,8 @@ privacy, and prohibited-use cases also passed.
 
 Automatic skill activation for a single established fact has no independent current runner, so that
 acceptance criterion remains unproven despite the negative trigger fixture.
+
+## 2026-12-02 follow-up
+
+All four Quick prompts chose Quick. Of the 15 excluded cases, one opened the entry point before excluding the workflow. See the [routing evidence](../automatic-activation-2026-12-02.md).
+See the [subsequent installed reruns](../routing-fixes-2026-12-02.md) for the current grade.

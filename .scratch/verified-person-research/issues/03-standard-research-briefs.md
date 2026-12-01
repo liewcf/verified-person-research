@@ -25,3 +25,8 @@ Verification: PASS on 2026-07-31; implementation complete, maintainer closure pe
 Live Standard Research produced 838 words from ten useful opened pages, excluded an opened
 same-name academic, recorded an inaccessible profile, preserved source classifications, created no
 file, and used no subagents.
+
+## 2026-12-02 follow-up
+
+Six of seven Standard prompts chose Standard. Case 7 chose Deep. See the [routing evidence](../automatic-activation-2026-12-02.md).
+See the [subsequent installed reruns](../routing-fixes-2026-12-02.md) for the current grade.

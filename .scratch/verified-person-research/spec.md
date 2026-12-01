@@ -3,7 +3,9 @@
 Status: implemented-with-verification-exceptions
 
 Verification: Representative live and deterministic installed-skill behavior passed on 2026-07-31.
-Automatic trigger routing and the actual subagent permission/spawn path remain untested.
+The [initial December routing test](automatic-activation-2026-12-02.md) recorded two misses across 30 cases.
+The [routing fix record](routing-fixes-2026-12-02.md) gives the subsequent installed results and open limits.
+The [December Deep test](delegated-deep-2026-12-02.md) exercised actual spawning with advance permission.
 
 ## Problem Statement
 

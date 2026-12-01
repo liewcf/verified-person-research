@@ -10,7 +10,8 @@ This is the authoritative contract for Research Mode selection and execution. `R
 3. Resolve ambiguous research depth to Quick Research.
 
 Do not activate this skill for a single established fact, profile or resume editing, company research,
-historical figures, contact discovery, lead generation, or generic networking advice.
+historical figures, contact discovery, lead generation, or generic networking advice. Exclude
+hiring decisions at discovery, including screening or ranking candidates against a role.
 
 ## Quick Research
 
@@ -25,7 +26,10 @@ historical figures, contact discovery, lead generation, or generic networking ad
 ## Standard Research
 
 - Use for Professional Preparation, including meeting, speaker, podcast, partnership, and board
-  context, or selected professional-claim verification.
+  context, investor preparation, or selected professional-claim verification. A founder brief
+  scoped to track record, shipped work and setbacks stays Standard even when the user wants a
+  full background on those questions. An explicit request for Deep or the entire career still
+  selects Deep.
 - Research Budget: usually 10–25 useful opened sources and approximately 700–1,200 words.
 - Run in the current agent. Never propose or spawn subagents.
 - Limit scope to the Public Professional Record.

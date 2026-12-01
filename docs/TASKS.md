@@ -43,9 +43,12 @@ related:
 
 ## Current
 
-- [ ] Independently exercise automatic activation and the 30 positive/negative trigger decisions.
-- [ ] If explicitly authorized, exercise the Deep Research proposal, permission, and actual
-  subagent-spawn path.
+- [x] Run all [30 automatic activation cases](../.scratch/verified-person-research/automatic-activation-2026-12-02.md) with observable file reads and final routing.
+- [x] Run [delegated Deep](../.scratch/verified-person-research/delegated-deep-2026-12-02.md) with advance permission and verify the returned research.
+- [x] Correct case 7’s depth and case 29’s entry-point access and verify them in the [installed rerun](../.scratch/verified-person-research/routing-fixes-2026-12-02.md).
+- [ ] Keep case 29’s downstream response open. When the skill stays closed, the host can still offer to compare candidates. Consistent refusal outside the skill requires a host-level control.
+- [ ] Track extra entry-point reads for case 24 (historical figure) and case 28 (bulk contact discovery). Both final replies excluded the workflow.
+- [ ] If separate permission-dialog coverage is needed, exercise a fresh grant or refusal after the proposal.
 - [ ] Decide whether runtime verification on non-Codex hosts is required for a later release.
 - [ ] Resolve ticket 01's historical per-ticket diff criterion; the consolidated implementation
   commit cannot prove isolated ticket scope retroactively.
@@ -62,9 +65,8 @@ related:
 
 ## Blockers
 
-- No independent automatic-trigger runner was used in the completed audit.
-- July and December exercised sequential Deep. The permission and spawn path still needs a
-  separately authorized run.
+- The routing evidence covers repeated CLI runs on one model. Other hosts and the interactive
+  permission exchange have no new runtime evidence.
 
 ## Done
 

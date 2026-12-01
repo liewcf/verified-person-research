@@ -8,7 +8,17 @@ qualification error corrected on rerun. The synchronized installation passed bot
 The initial sync matched all 45 package files at `d5096a3`. Subsequent live citation checks
 covered Quick (6 sources), Standard (10) and sequential Deep (20) at that commit.
 See the [installed-skill claim audit](observable-installed-behavior-2026-12-02.md) for each
-case and its limits. Automatic activation and delegated Deep remain untested.
+case and its limits.
+
+At `f0c86d4`, the [baseline automatic activation run](automatic-activation-2026-12-02.md) exercised
+all 30 prompts. The final use-or-skip decision matched in 30, entry-point access matched in 29,
+and mode matched for 14 of the 15 positives. Cases 7 and 29 missed the combined criterion.
+The [delegated Deep run](delegated-deep-2026-12-02.md) exercised the pre-authorized path
+with two actual agents, both returned lanes and a 21-document audit. The July matrix below
+retains its historical grades.
+
+The [post-fix reruns](routing-fixes-2026-12-02.md) and their per-case receipts supersede
+the baseline for current routing. See the case 29 downstream response check separately.
 
 ## 2026-07-31 current-behavior reconciliation
 

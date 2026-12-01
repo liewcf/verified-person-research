@@ -23,6 +23,20 @@ related:
 
 ## 2026-12-02
 
+- Fixed founder-brief routing and moved hiring instructions into the discovery description.
+  Recorded [six full installed reruns](../.scratch/verified-person-research/routing-fixes-2026-12-02.md).
+  The final combined result was 28/30. Case 29 skipped the skill but still proposed candidate
+  comparison. Cases 24 and 28 opened the entry point before excluding a historical figure and bulk contacts.
+  Both validators and six CLI tests passed in source and installed copies. Verified all 180
+  receipts and all 51 installed files by relative path, SHA-256 and executable bits.
+
+- Recorded the [30-case activation test](../.scratch/verified-person-research/automatic-activation-2026-12-02.md)
+  and per-case receipts. Cases 7 and 29 missed the combined routing check.
+- Recorded an [authorized two-agent Deep run](../.scratch/verified-person-research/delegated-deep-2026-12-02.md)
+  with a 21-document claim audit. The work-level concert record resolved the 1994 premiere credit.
+- Checked all 30 receipts against the fixture and CLI traces. Both package validators, six CLI
+  regression tests, relative-link checks and diff whitespace checks passed on the research records.
+
 - Shortened the core workflow and search playbook, aligned the glossary, reports and README,
   and added four behavioral definitions covering source trust, save destinations, namesakes and
   screening. Removed a baseline comparison without supporting records in this repository.

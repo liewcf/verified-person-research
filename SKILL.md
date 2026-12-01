@@ -1,12 +1,16 @@
 ---
 name: verified-person-research
 description: >-
-  Professional Background Research for a specific real, living person using public sources. Use for
-  identity and professional-background questions, meeting or speaker preparation, public professional
-  claim verification that requires source checking, and explicitly requested Deep Research or a cited
-  Life Story. Supports Quick, Standard, and Deep Research. Never contact the subject. Do not use for a
-  single established fact, profile editing, resume screening, company research, contact discovery, or
-  historical figures.
+  Hiring? Skip this skill, offer criteria only. Skip single facts and the deceased. Open for bios.
+  Use Quick for “who is X?” and basic career background about living people, including well-known
+  public figures. For hiring, offer to define job criteria without requesting CVs.
+  Leave the skill unopened for single-fact lookups and hiring decisions. Decline applicant
+  screening, comparison and ranking without requesting candidate materials.
+  Use Standard for meeting or speaker preparation, investor questions
+  about a founder's track record, and professional claim verification. Use Deep for an explicitly
+  requested full investigation, complete career history or cited Life Story. Never contact the
+  subject. Exclude a single established fact, profile editing, company research, contact discovery
+  and historical figures.
 ---
 
 # Verified Person Research
@@ -22,8 +26,10 @@ lead generation and contact enrichment. Company research, historical figures, pr
 single established facts fall outside this workflow.
 
 For a mixed request, explain the refusal and continue any **independent** permitted task. A request
-for a factual dossier to decide whom to hire still serves applicant screening. Investment-related
-research may cover documented roles, claims and outcomes. Exclude investment advice and valuations.
+for a factual dossier to decide whom to hire still serves applicant screening. If that purpose
+emerges after activation, stop before collecting candidate materials or assessing fit. Offer to
+help define role criteria. Investment-related research may cover documented roles, claims and
+outcomes. Exclude investment advice and valuations.
 
 For Standard or Deep Research on an apparent Private Individual, establish a legitimate professional
 purpose first. Use the purpose the user already gave (such as podcast preparation). Ask when it is
