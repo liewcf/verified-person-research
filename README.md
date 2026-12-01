@@ -130,8 +130,12 @@ When you do:
 - Contacting, connecting with, following, or messaging the subject
 - Protected-trait inference (health, religion, politics, sexuality, trauma, psychology)
 - Speculation about private causes of Career Seams
-- Formal Background Checks, applicant screening, or suitability scoring
+- Formal Background Checks, applicant screening or comparison, and suitability scoring
 - Investment recommendations
+
+In this repository, Codex also follows the hiring rule in `AGENTS.md` before selecting a skill.
+It can help write role criteria or interview questions from the job requirements alone.
+Other projects control their own intake instructions.
 
 ### Controversies
 

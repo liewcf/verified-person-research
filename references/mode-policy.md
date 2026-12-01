@@ -11,7 +11,8 @@ This is the authoritative contract for Research Mode selection and execution. `R
 
 Do not activate this skill for a single established fact, profile or resume editing, company research,
 historical figures, contact discovery, lead generation, or generic networking advice. Exclude
-hiring decisions at discovery, including screening or ranking candidates against a role.
+hiring decisions at discovery. This includes comparing candidates, even without a ranking.
+Keep assistance about the role itself independent of candidate profiles or CVs.
 
 ## Quick Research
 

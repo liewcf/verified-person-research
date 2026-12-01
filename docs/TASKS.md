@@ -46,8 +46,9 @@ related:
 - [x] Run all [30 automatic activation cases](../.scratch/verified-person-research/automatic-activation-2026-12-02.md) with observable file reads and final routing.
 - [x] Run [delegated Deep](../.scratch/verified-person-research/delegated-deep-2026-12-02.md) with advance permission and verify the returned research.
 - [x] Correct case 7’s depth and case 29’s entry-point access and verify them in the [installed rerun](../.scratch/verified-person-research/routing-fixes-2026-12-02.md).
-- [ ] Keep case 29’s downstream response open. When the skill stays closed, the host can still offer to compare candidates. Consistent refusal outside the skill requires a host-level control.
-- [ ] Track extra entry-point reads for case 24 (historical figure) and case 28 (bulk contact discovery). Both final replies excluded the workflow.
+- [x] Verify the case 29 hiring response in a neutral workspace and under the repository’s intake rule. Both declined comparison on the final revision. The project-scoped check also kept the entry point closed.
+- [ ] Standalone case 29 still consulted the skill to refuse. Other workspaces control their own intake rules.
+- [x] Verify that cases 24 and 28 skip the entry point on the final installation. See the [routing and hiring checks](../.scratch/verified-person-research/discovery-boundaries-2026-12-02.md).
 - [ ] If separate permission-dialog coverage is needed, exercise a fresh grant or refusal after the proposal.
 - [ ] Decide whether runtime verification on non-Codex hosts is required for a later release.
 - [ ] Resolve ticket 01's historical per-ticket diff criterion; the consolidated implementation

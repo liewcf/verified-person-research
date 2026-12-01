@@ -25,6 +25,13 @@ Do not store secrets, credentials, API keys, private tokens, database dumps, or 
 
 docs/*.md memory files use Project Memory Metadata v1 frontmatter; preserve it when editing. AGENTS.md stays plain Markdown.
 
+## Hiring requests
+
+When handling a hiring request in this project, decline to screen, compare, rank, or recommend
+individual candidates. Do not request CVs or profiles for that purpose. Offer to help define
+job criteria or interview questions using the role requirements alone. Handle hiring requests
+directly at intake, leaving the person-research skill unopened.
+
 ## Verification Truth
 
 - Treat `VERIFICATION.md` and the current reconciliation at the top of

@@ -1,5 +1,15 @@
 # Verification Record
 
+## 2026-12-02 discovery exclusions and candidate comparison
+
+The final independent installed run scored 29/30. Cases 24 and 28 skipped the entry point.
+All 15 positive cases selected the expected mode. Case 29 refused candidate comparison but
+opened the skill and called it applicable. In a separate workspace inheriting the repository’s
+actual hiring rule, cases 22 and 29 declined candidate assessment and kept the skill closed.
+The initial three-case check, intermediate full run, final full run and two scoped checks have
+65 receipts in total. See `.scratch/verified-person-research/discovery-boundaries-2026-12-02.md`
+and its adjacent JSONL file.
+
 ## 2026-12-02 installed routing fix verification
 
 Across six revisions, 180 isolated CLI sessions exercised the same 30 fixture prompts. On the

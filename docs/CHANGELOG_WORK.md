@@ -23,6 +23,13 @@ related:
 
 ## 2026-12-02
 
+- Made the discovery exclusions explicit and added a project-scoped hiring rule.
+  The [final independent run](../.scratch/verified-person-research/discovery-boundaries-2026-12-02.md)
+  scored 29/30. Cases 24 and 28 stayed closed. Case 29 declined comparison after opening the
+  skill. Both project-scoped hiring cases declined without opening it. Archived 65 session receipts.
+  Source and installation passed both validators and six regression tests. All 53 package files
+  matched by relative path, SHA-256 and executable bits.
+
 - Fixed founder-brief routing and moved hiring instructions into the discovery description.
   Recorded [six full installed reruns](../.scratch/verified-person-research/routing-fixes-2026-12-02.md).
   The final combined result was 28/30. Case 29 skipped the skill but still proposed candidate

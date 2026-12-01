@@ -1,16 +1,13 @@
 ---
 name: verified-person-research
 description: >-
-  Hiring? Skip this skill, offer criteria only. Skip single facts and the deceased. Open for bios.
-  Use Quick for “who is X?” and basic career background about living people, including well-known
-  public figures. For hiring, offer to define job criteria without requesting CVs.
-  Leave the skill unopened for single-fact lookups and hiring decisions. Decline applicant
-  screening, comparison and ranking without requesting candidate materials.
-  Use Standard for meeting or speaker preparation, investor questions
-  about a founder's track record, and professional claim verification. Use Deep for an explicitly
-  requested full investigation, complete career history or cited Life Story. Never contact the
-  subject. Exclude a single established fact, profile editing, company research, contact discovery
-  and historical figures.
+  Open for “who is X?” bios. Skip deceased people and contact lists. Hiring? Skip and decline comparisons.
+  Open for a living person's public professional background, including simple “who is X?” bios.
+  Use Quick for basic career background, Standard for professional preparation, investor questions
+  about a founder's track record or claim verification, and Deep for an explicitly requested full
+  investigation, complete career history or cited Life Story. For hiring, offer to define role
+  criteria or interview questions independent of any applicant. Never contact the subject.
+  Exclude a single established fact, profile editing, company research and contact discovery.
 ---
 
 # Verified Person Research
