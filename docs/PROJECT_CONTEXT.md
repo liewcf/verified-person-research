@@ -30,7 +30,8 @@ related:
   offline source-skill checks. At `f0c86d4` the installed workflow was also tested across
   30 isolated CLI routing sessions and a pre-authorized two-agent Deep run. See
   [verification](../VERIFICATION.md) for the baseline and the repeated installed reruns.
-  The skill description guides discovery. In this checkout, `AGENTS.md` also directs Codex to decline candidate comparison.
+  The discovery description gives Codex a hiring refusal it can use before reading the skill.
+  In this checkout, `AGENTS.md` also directs Codex to decline candidate comparison.
   Other workspaces control their own replies to excluded requests.
   July results are historical.
   The active installation at `~/.agents/skills/verified-person-research` matched the source after

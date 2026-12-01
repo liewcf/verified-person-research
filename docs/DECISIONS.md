@@ -22,6 +22,10 @@ related:
 
 ## 2026-12-02
 
+- Give the host a directly usable hiring refusal in the discovery description. At evaluation
+  time, read the entire reply. Offering to map applicants’ experience to job criteria still
+  uses candidate information, even after an opening refusal.
+
 - Use Standard for investor preparation scoped to a founder’s track record, products and
   setbacks. A request for the entire career or explicit Deep still selects Deep.
 - Name deceased subjects and contact lists in the discovery description. Use a repository-level

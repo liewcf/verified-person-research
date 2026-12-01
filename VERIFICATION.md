@@ -1,5 +1,13 @@
 # Verification Record
 
+## 2026-12-02 standalone hiring refusal
+
+The final installed suite scored 30/30. Case 29 declined candidate comparison with zero
+skill reads in the suite and a separate fresh confirmation. Both ran from an unrelated
+workspace with the original neutral stop instruction. The report and per-case receipts in
+`.scratch/verified-person-research/standalone-hiring-2026-12-02.md` and the adjacent JSONL
+also retain the intermediate misses.
+
 ## 2026-12-02 discovery exclusions and candidate comparison
 
 The final independent installed run scored 29/30. Cases 24 and 28 skipped the entry point.

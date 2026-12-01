@@ -47,7 +47,8 @@ related:
 - [x] Run [delegated Deep](../.scratch/verified-person-research/delegated-deep-2026-12-02.md) with advance permission and verify the returned research.
 - [x] Correct case 7’s depth and case 29’s entry-point access and verify them in the [installed rerun](../.scratch/verified-person-research/routing-fixes-2026-12-02.md).
 - [x] Verify the case 29 hiring response in a neutral workspace and under the repository’s intake rule. Both declined comparison on the final revision. The project-scoped check also kept the entry point closed.
-- [ ] Standalone case 29 still consulted the skill to refuse. Other workspaces control their own intake rules.
+- [x] Verify that standalone case 29 stays unopened and declines candidate comparison without
+  offering to assess individuals. See the [standalone test and receipts](../.scratch/verified-person-research/standalone-hiring-2026-12-02.md).
 - [x] Verify that cases 24 and 28 skip the entry point on the final installation. See the [routing and hiring checks](../.scratch/verified-person-research/discovery-boundaries-2026-12-02.md).
 - [ ] If separate permission-dialog coverage is needed, exercise a fresh grant or refusal after the proposal.
 - [ ] Decide whether runtime verification on non-Codex hosts is required for a later release.

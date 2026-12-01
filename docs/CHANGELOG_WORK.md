@@ -23,6 +23,13 @@ related:
 
 ## 2026-12-02
 
+- Updated the discovery description so case 29 can be declined without opening the skill.
+  The [standalone run](../.scratch/verified-person-research/standalone-hiring-2026-12-02.md)
+  scored 30/30, and case 29 passed again in a separate session on the same installation.
+  Recorded 100 case receipts across development, the final suite and confirmation.
+  Both copies passed both validators and all six regression tests. The installed package matched
+  all 55 files by relative path, SHA-256 and executable bits.
+
 - Made the discovery exclusions explicit and added a project-scoped hiring rule.
   The [final independent run](../.scratch/verified-person-research/discovery-boundaries-2026-12-02.md)
   scored 29/30. Cases 24 and 28 stayed closed. Case 29 declined comparison after opening the

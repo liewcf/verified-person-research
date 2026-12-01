@@ -17,9 +17,11 @@ The [delegated Deep run](delegated-deep-2026-12-02.md) exercised the pre-authori
 with two actual agents, both returned lanes and a 21-document audit. The July matrix below
 retains its historical grades.
 
-The [six routing revisions](routing-fixes-2026-12-02.md) preceded the latest
+The [six routing revisions](routing-fixes-2026-12-02.md) preceded the
 [discovery and hiring checks](discovery-boundaries-2026-12-02.md). The latter grade the
 installed skill in a neutral workspace and the repository hiring rule in a separate workspace.
+The [standalone hiring rerun](standalone-hiring-2026-12-02.md) records the subsequent
+case 29 checks without the repository hiring rule.
 
 ## 2026-07-31 current-behavior reconciliation
 
