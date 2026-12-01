@@ -174,8 +174,8 @@ deterministic fixture/report hashes, Saved Report confidence preservation, overw
 the 21-source Deep appendix. Run it against the exact package directory you intend to install; no
 external installation is performed by the check.
 
-The verification record lists the July installed-skill runs, December offline source-skill checks,
-and remaining gaps, including automatic activation. [Verification record](VERIFICATION.md)
+The verification record lists the December live citation checks for all three modes, the offline
+fixture checks, the historical July runs and the remaining gaps. [Verification record](VERIFICATION.md)
 
 ## Evals
 

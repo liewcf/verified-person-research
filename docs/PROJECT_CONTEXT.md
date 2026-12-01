@@ -25,8 +25,9 @@ related:
 - Project purpose: A Codex skill for evidence-bounded Professional Background Research on real
   people, with explicit identity, confidence, privacy, and prohibited-use controls.
 - Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
-- Current source: reviewed v0.1 workflow and validator. The latest verification
-  distinguishes December offline source-skill checks from July live installed-skill results.
+- Current source: reviewed v0.1 workflow and validator. December verification covers live Quick,
+  Standard and sequential Deep citation checks on the installation at `d5096a3`, plus separate
+  offline source-skill checks. July results are historical.
   The active installation at `~/.agents/skills/verified-person-research` matched the source after
   the authorized 2026-12-02 sync.
 

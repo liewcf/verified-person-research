@@ -31,6 +31,10 @@ related:
 - Recorded three offline research runs and a screening refusal in the release-evidence index.
 - Synchronized the active installation, verified all 45 package files by path and hash, and ran
   both validators and the six CLI regression tests from the installed directory.
+- Recorded the three live installed-skill citation checks against `d5096a3` in the
+  [claim audit](../.scratch/verified-person-research/observable-installed-behavior-2026-12-02.md)
+  and updated the evidence indexes. The sync including this record matched all 46 package files
+  by path, SHA-256 and executable bits. Both validators and all six CLI tests passed in each copy.
 
 ## 2026-09-08
 

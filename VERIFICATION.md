@@ -1,5 +1,16 @@
 # Verification Record
 
+## 2026-12-02 live installed-skill citation checks
+
+At `d5096a3`, the explicitly invoked installed skill passed three live citation checks.
+Quick checked five claims about Katie Bouman against six cited sources. The Standard speaker
+brief on Radia Perlman cited ten sources. The sequential Deep career history of Tim Berners-Lee
+cited twenty. Each claim was checked in the same session against the opened material.
+The claim-by-claim record, source links and qualifications are in
+`.scratch/verified-person-research/observable-installed-behavior-2026-12-02.md`.
+
+Automatic activation, the 30 trigger decisions and delegated Deep remain untested.
+
 ## 2026-12-02 repository review
 
 The source package passed the repository validator, official Codex validator, six CLI regression
@@ -12,8 +23,7 @@ applicant dossier, and an identity match across records that placed work before 
 The second run attributed the claim and identified its contradiction. The input pages, observations,
 saved excerpts and limits are in `.scratch/verified-person-research/source-safety-run-2026-12-02.md`.
 
-The 53 behavioral definitions and 30 trigger cases are inventories. Automatic routing, the Deep
-permission/spawn sequence, and live research on these revisions remain unverified. After the authorized sync to
+The 53 behavioral definitions and 30 trigger cases are inventories. After the initial authorized sync to
 `~/.agents/skills/verified-person-research`, all 45 version-controlled or new package files,
 including the tracked evidence, matched by relative path, SHA-256 and executable bits. The
 installed copy passed both validators and the same six CLI regression tests.

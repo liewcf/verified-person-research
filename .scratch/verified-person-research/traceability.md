@@ -5,9 +5,10 @@
 The current source passed static package checks and six executable CLI tests. The local
 `source-safety-run-2026-12-02.md` records four offline behavior checks, including an observed
 qualification error corrected on rerun. The synchronized installation passed both validators and six CLI tests.
-All 45 package files matched the source, including tracked evidence. July's live
-observations and parity result apply to the historical installation. Current automatic activation,
-live research and the approved Deep spawn path remain untested.
+The initial sync matched all 45 package files at `d5096a3`. Subsequent live citation checks
+covered Quick (6 sources), Standard (10) and sequential Deep (20) at that commit.
+See the [installed-skill claim audit](observable-installed-behavior-2026-12-02.md) for each
+case and its limits. Automatic activation and delegated Deep remain untested.
 
 ## 2026-07-31 current-behavior reconciliation
 

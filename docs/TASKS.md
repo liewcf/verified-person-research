@@ -24,7 +24,8 @@ related:
 
 - [x] Exercise the revised confidence, degree chronology, screening and save boundaries on offline
   fictional inputs. The first run exposed a founding-claim qualification issue, corrected on rerun.
-- [ ] Verify live research against the current source package. See `VERIFICATION.md` for scope.
+- [x] Verify live Quick, Standard and sequential Deep on the installation matching `d5096a3`.
+  See the [claim audit](../.scratch/verified-person-research/observable-installed-behavior-2026-12-02.md).
 
 ## 2026-09-08 review fixes
 
@@ -49,7 +50,7 @@ related:
 - [ ] Resolve ticket 01's historical per-ticket diff criterion; the consolidated implementation
   commit cannot prove isolated ticket scope retroactively.
 
-## Verification
+## Historical verification — July 2026
 
 - Quick PASS: 426 words and 6 useful opened sources.
 - Standard PASS: 838 words and 10 useful opened sources, including a rejected same-name collision.
@@ -62,8 +63,8 @@ related:
 ## Blockers
 
 - No independent automatic-trigger runner was used in the completed audit.
-- The completed audit prohibited subagents, so the actual permission/spawn path remains contract
-  only until separately authorized.
+- July and December exercised sequential Deep. The permission and spawn path still needs a
+  separately authorized run.
 
 ## Done
 
