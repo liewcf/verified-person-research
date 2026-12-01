@@ -4,7 +4,7 @@ description: Current tasks, blockers, verification state, and recommended next a
 doc_type: task_state
 status: active
 created: 2026-07-31
-updated: 2026-09-08
+updated: 2026-12-02
 tags:
   - project-memory
   - tasks
@@ -20,12 +20,20 @@ related:
 
 # Tasks
 
+## 2026-12-02 source verification
+
+- [x] Exercise the revised confidence, degree chronology, screening and save boundaries on offline
+  fictional inputs. The first run exposed a founding-claim qualification issue, corrected on rerun.
+- [ ] Verify live research against the current source package. See `VERIFICATION.md` for scope.
+
 ## 2026-09-08 review fixes
 
 - [x] Clarify the Probable exception, downgrade the founding example, and remove degree-date exclusion.
-- [ ] Exercise the revised confidence and mature-student cases in observable behavioral runs.
-- [ ] Synchronize the installed package only if separately authorized; repository changes currently
-  differ from `/Users/cheonfongliew/.agents/skills/verified-person-research`.
+- [x] Exercise revised confidence with fictional opened sources (2026-12-02).
+- [x] Verify the mature-student identity case using two dated records. The agent matched the
+  professional identifiers and retained both the earlier work and the later degree (2026-12-02).
+- [x] Synchronize the authorized installation at `~/.agents/skills/verified-person-research`
+  and verify the contents of all 45 package files (2026-12-02).
 
 ## Recommended Next Action
 

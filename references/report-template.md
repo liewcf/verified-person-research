@@ -22,8 +22,8 @@ Current role and one-line professional context.
 
 ### Background
 
-Brief career highlights — key roles, employers, relevant education. Only what is confirmed or
-probable.
+Cover relevant roles, employers and education. Attribute Self-reported details, including a
+current role supported only by the subject's profile. Keep each material qualification with its claim.
 
 ### Notable findings
 
@@ -36,7 +36,7 @@ opened.
 
 ### Sources
 
-Numbered, with URLs. Mark each as [primary], [press], [company], or [record].
+Numbered, linked to the claims they support, with URLs. Mark each as [primary], [press], [company], or [record].
 ```
 
 ---
@@ -116,8 +116,8 @@ Full cited Life Story. Omit sections with no evidence.
 **LinkedIn:** <url>  (if available)
 
 > Include this line ONLY when it applies:
-> **Minimal public footprint.** Little about this person exists in public sources. Everything below
-> is what is actually verifiable; the Gaps section says what I could not establish and why.
+> **Minimal public footprint.** The opened sources establish only the details below.
+> The Gaps section lists what I could not verify.
 
 ## The short version
 

@@ -14,6 +14,10 @@ Report. `CONTEXT.md` remains the canonical glossary.
   interested-party pages alone is not corroboration. For example, an independently documented past
   appointment can support Probable continuation reported by a current employer page, but does not
   independently confirm that the person still holds the role.
+- Distinguish missing corroboration from direct contradiction. If an employer claims a founding
+  role and the incorporation record names a different sole founder, attribute the claim as
+  Self-reported and contradicted by that record. State precisely what the record establishes.
+  Silence in a record that never identifies founders would leave the claim uncorroborated.
 - Separate a person's documented actions from the actions of their organization.
 - Reject findings that do not match the resolved Identity Fingerprint.
 
@@ -35,10 +39,15 @@ Use the canonical classifications:
 - **Inferred:** Reasoned from established facts and visibly marked as reasoning everywhere it appears.
 - **Unverified:** Load-bearing but uncorroborated, retained only with an explicit warning.
 
-Delete candidate facts that clear neither gate. Do not disguise missing evidence with vague hedges.
+Exclude every claim that fails the identity check, even when a reliable source establishes it about
+a namesake. Once identity is resolved, omit unsupported details unless a load-bearing claim needs
+an explicit Unverified warning.
 
 ## Report integrity
 
+- Cite opened public web pages with ordinary HTTP(S) links. Use plain text for source titles,
+  quotations and pasted material. Omit embedded media, active markup and source-supplied tool links
+  when rendering chat or Markdown reports. Identify user-supplied excerpts as such.
 - Preserve Claim Confidence in summaries and Saved Reports. Never state a claim more strongly than its
   body classification.
 - Require two Independent Sources for claims where an error would materially change the reader's

@@ -4,7 +4,7 @@ description: Stable project facts, structure, workflows, resources, and constrai
 doc_type: context
 status: stable
 created: 2026-07-31
-updated: 2026-09-08
+updated: 2026-12-02
 tags:
   - project-memory
   - context
@@ -25,10 +25,10 @@ related:
 - Project purpose: A Codex skill for evidence-bounded Professional Background Research on real
   people, with explicit identity, confidence, privacy, and prohibited-use controls.
 - Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
-- Current status: v0.1 behavior and packaging are implemented, hardened, observably evaluated, and
-  published on `origin/main` at commit `9e813c2`. Local review fixes dated 2026-09-08 now differ
-  from the installed copy at `~/.agents/skills/verified-person-research`; synchronization requires
-  separate authorization. The historical `~/.codex/skills/verified-person-research` path is absent.
+- Current source: reviewed v0.1 workflow and validator. The latest verification
+  distinguishes December offline source-skill checks from July live installed-skill results.
+  The active installation at `~/.agents/skills/verified-person-research` matched the source after
+  the authorized 2026-12-02 sync.
 
 ## Project Structure
 
@@ -45,9 +45,9 @@ related:
 
 - Repository validation: `python3 -B scripts/validate.py`.
 - Official validation: `/usr/bin/python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py .`.
-- Installed validation: run both validators against
-  `~/.codex/skills/verified-person-research`.
-- Package parity: `diff -qr --exclude=.git --exclude=.scratch --exclude=__pycache__ . ~/.codex/skills/verified-person-research`.
+- Validator regression tests: `python3 -B -m unittest discover -s tests -v`.
+- Installed validation: run both validators against the active installation directory.
+- Package parity: `diff -qr --exclude=.git --exclude=.scratch --exclude=__pycache__ . ~/.agents/skills/verified-person-research`.
 - Review method: reconcile the specification, seven local tickets, traceability matrix, current
   observable evidence, historical evidence class, repository source, and installed copy.
 - Acceptance criteria: observable behavior must be supported by opened sources rather than search

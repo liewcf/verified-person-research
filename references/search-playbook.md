@@ -1,180 +1,43 @@
-# Search Playbook
+# Search playbook
 
-Query patterns per lane, and how to handle the sources that block you.
+Pair the name with a distinguishing public professional fact in every query. A platform, generic
+job title or search term such as “interview” alone cannot distinguish namesakes. If the user gives
+only a common name, ask for an employer, publication or project. For a distinctive public figure,
+start with a known professional token and verify it on an opened page.
 
-**Contents**
-- [The two rules that govern every query](#the-two-rules-that-govern-every-query)
-- [Lane 1 — Own voice](#lane-1--own-voice-highest-yield)
-- [Lane 2 — Core web & press](#lane-2--core-web--press)
-- [Lane 3 — Self-published](#lane-3--self-published)
-- [Lane 4 — Records (conditional)](#lane-4--records-conditional)
-- [Blocked sources: what to do](#blocked-sources-what-to-do)
-- [Name collision: how to break a tie](#name-collision-how-to-break-a-tie)
+## Query by the question
 
----
+Start with the lane that can answer the question. For sequential Deep Research, work through the
+relevant lanes in the order below. Keep the same Identity Fingerprint throughout. Reuse an opened
+source across claims when it supports each one.
 
-## The two rules that govern every query
-
-**1. Never search the bare name.** `"Sarah Chen"` returns a thousand strangers. Every query pairs
-the name with a **fingerprint token** — an employer, a school, a city, a product, a co-founder:
-
-```
-"Sarah Chen" Stripe
-"Sarah Chen" "University of Michigan"
-"Sarah Chen" bakery Oakland
-```
-
-This is not a nicety. It is the mechanism that keeps another person's life out of the report.
-
-**2. Search the seam, not the subject.** "Sarah Chen biography" returns nothing, because nobody
-wrote one. The productive queries target the *transitions* you mapped:
-
-```
-"Sarah Chen" "left Goldman"
-"Sarah Chen" "why I quit" OR "why I left"
-"Sarah Chen" founder story
-"Sarah Chen" "how I got started"
-```
-
----
-
-## Lane 1 — Own voice (highest yield)
-
-Where the life story actually is. A person who has never been written about has still been *asked
-about themselves* — and podcast hosts ask exactly the questions you want answered.
-
-```
-"<Name>" podcast
-"<Name>" interview <employer>
-"<Name>" episode
-"<Name>" "in conversation with"
-"<Name>" keynote OR panel OR talk <industry>
-site:youtube.com "<Name>" <employer>
-"<Name>" fireside chat
-"<Name>" AMA
-"<Name>" alumni profile <school>
-"<Name>" "tell us about yourself" OR "how did you get into"
-```
-
-Then chase the **conference and event circuit** — speaker pages carry a bio the subject wrote and a
-talk abstract that reveals what they care about:
-
-```
-"<Name>" speaker <conference name>
-"<Name>" 2023 OR 2024 summit OR conference speaker
-```
-
-**Working the finds:**
-- YouTube and most podcast platforms have transcripts. Fetch them. A 45-minute interview is often the
-  single richest document in the entire research run — it usually opens with "so tell us how you got
-  here", which is literally the question you are trying to answer.
-- Show notes frequently contain a bio and the episode's key beats. Cheap to fetch, high value.
-- Pull short direct quotes accurately. They preserve the person's voice, but they remain
-  **Self-reported** evidence: a faithful quotation proves what the person said, not that every claim
-  inside the quotation is true.
-
-## Lane 2 — Core web & press
-
-```
-"<Name>" <employer>
-"<Name>" <employer> announcement OR appointed OR joins OR promoted
-"<Name>" <company> funding OR raises OR Series
-site:crunchbase.com "<Name>"
-"<Name>" <company> "co-founder" OR "founding team"
-"<Name>" award OR "40 under 40" OR "power list"
-site:<company-domain> "<Name>"          ← their employer's own About/team/leadership page
-"<Name>" quoted OR "said" <industry topic>
-```
-
-Company About pages and press releases are **Self-reported** evidence, not Confirmed — the company
-is not a neutral witness about its own executive. Trade press covering the same fact independently
-upgrades it.
-
-Also worth a pass: **the companies themselves.** If the subject was employee #4 at a startup that
-imploded in 2019, the story of that implosion *is* part of their life story, and it is far better
-documented than they are. Research the orbit when the person is thin — but attribute carefully:
-the company's story is not automatically theirs.
-
-## Lane 3 — Self-published
-
-Their own writing is the closest thing to a primary source you'll get.
-
-```
-site:medium.com "<Name>"
-site:substack.com "<Name>"
-site:github.com "<Name>"                    ← the README and bio, plus commit history dates
-"<Name>" blog OR newsletter <employer>
-site:x.com "<Name>"  /  site:twitter.com "<Name>"
-"<Name>" "my first job" OR "joining" OR "transitioned to"
-```
-
-Professional first-person phrases such as `"<Name>" "my first job"` can clarify documented career
-transitions. Do not search for private family or childhood explanations.
-
-**Personal sites** are gold and easy to miss. Try `<firstname><lastname>.com`, `.io`, `.dev`,
-`.me`. Many carry an unguarded "About" written years ago that says more than any press coverage.
-
-## Lane 4 — Records (conditional)
-
-Run **only** if the anchors say academic, researcher, scientist, clinician or inventor. For an
-operator or marketer this lane returns nothing and costs you ten minutes.
-
-But when it applies, it isn't a supporting lane — it *is* the biography. A researcher's papers, in
-order, are their intellectual autobiography: the field they entered, the lab they trained in, who
-they published with, when they switched problems, and who they became.
-
-```
-site:scholar.google.com "<Name>"
-"<Name>" patent
-site:pubmed.ncbi.nlm.nih.gov "<Name>"
-"<Name>" thesis OR dissertation <university>
-"<Name>" ORCID
-"<Name>" "et al" <field>
-```
-
-Read the co-author list and the affiliation history. Both are timeline evidence, and both are
-fingerprint-checkable.
-
----
-
-## Blocked sources: what to do
-
-Blocks are normal. Route around them, and **record every source you could not reach** — the report's
-provenance section must show its blind spots.
-
-| Source | Reality | Route around it |
+| Lane | Example query | What to check on the opened source |
 |---|---|---|
-| **LinkedIn `/in/` profile** | `www` 301s to a country subdomain, which often *does* serve a partial public profile. HTTP 999 = hard bot-block. | Follow the redirect to `my.` / `pk.` / `ae.` / `uk.linkedin.com` and fetch again. On 999, stop and ask the user to paste — retrying and trying other subdomains just returns 999. **Treat any fetched profile as a fragment, never an anchor list** (see SKILL.md, "Profile handling"). |
-| **LinkedIn `/posts/`** | **Not blocked the way `/in/` is** — these fetch fine even when the profile returns 999. | `site:linkedin.com/posts "<Name>"` via WebSearch, then WebFetch each hit. This is own-voice material — their announcements, their exits, their reflections — and it has salvaged an entire run where the profile was walled. Always try it when `/in/` fails. |
-| **X / Twitter** | Login wall since 2023 | Use `site:x.com` search only for discovery, then rely on independently accessible pages that can be opened directly. Do not use mirrors or other services to evade login or access controls; search snippets alone are not evidence. |
-| **Instagram** | Login wall on most content | Public-profile snippets via search; press coverage that embeds posts. Usually not worth much effort. |
-| **Facebook** | Mostly walled | Skip unless a specific public page is known |
-| **Medium / Substack** | Sometimes metered | Usually fetchable; try the RSS feed if the page fights you |
-| **Academic PDFs** | Often fetchable | Try the arXiv or repository mirror if the publisher blocks |
+| Own voice | `"<Name>" "<project>" interview` or `"<Name>" "<former employer>" "why I left"` | Locate the speaker's actual words in an interview, transcript or talk. Attribute explanations to the speaker. An event bio may repeat their own account. |
+| Core web and press | `"<Name>" "<employer>" appointed` or `"<Name>" "<product>" launch` | Check dates, who performed the action and whether coverage independently reports it. Several copies of one release have one origin. |
+| Self-published | `"<Name>" "<publication>" newsletter` or `site:github.com "<Name>" "<project>"` | Open the byline, project or linked professional profile. Check the professional token before attributing the material. |
+| Records, when relevant | `"<Name>" "<university>" dissertation` or `"<Name>" "<assignee>" patent` | For researchers, clinicians or inventors, use dated affiliations, co-authors and assignees to distinguish people and their contributions. |
 
-Do not attempt to bypass a login, paywall, CAPTCHA, `robots.txt`, or other access control. Mirrors may
-not be used to evade those controls. A 403 is an answer. Record the inaccessible source, and use a
-claim only when independently accessible evidence can be opened.
+For a Career Seam, search the transition between dated anchors. A company's financing or closure
+can explain the company's history. Attribute a personal role or reason only when a source connects
+the person to it. Stop when the remaining sources repeat the same underlying account.
 
----
+## Blocked or partial sources
 
-## Name collision: how to break a tie
+Record which material source could not be opened and what that prevents you from establishing.
+Do not use mirrors, alternate hosts, credentials or alternate feeds to evade a login, paywall,
+CAPTCHA, robots restriction or explicit block. Use independently accessible evidence, such as a
+publisher-authorized open paper or an unrelated appointment record. Snippets are discovery only.
 
-You will hit this constantly. The tools, in order of strength:
+A partial LinkedIn profile can supply leads. If access is blocked, move to a relevant public talk,
+employer announcement or independently accessible post. Ask for pasted professional profile text
+when it would help. Treat it as user-supplied material and verify claims against opened evidence.
+Never infer an employment gap from missing profile rows.
 
-1. **Co-occurring fingerprint tokens.** Does the article mention the employer, the school, the city,
-   the co-founder? One match is suggestive; two is strong.
-2. **Timeline coherence.** Check apparent conflicts against documented professional dates. A 2012
-   article about a "20-year veteran" and a first degree in 2014 can describe the same person: a
-   degree may follow substantial work experience. Treat this as a question to corroborate, not an
-   identity exclusion; do not infer career start or age from graduation dates.
-3. **Photograph.** If the source carries a picture and you have the profile photo, compare.
-4. **Field.** A Sarah Chen who is a paediatric oncologist is not the Sarah Chen who runs growth at a
-   fintech — unless a seam says she retrained, which is exactly the kind of thing you should check
-   rather than assume.
-5. **Handle continuity.** The same `@handle` across GitHub, X and a personal site is strong linkage.
+## Namesakes and apparent conflicts
 
-If, after all that, two plausible candidates remain **and the difference is material to the story —
-stop and ask the user.** Present both with their distinguishing details. The user usually knows
-instantly. Guessing here doesn't produce a slightly-wrong report; it produces a confident report
-about a stranger, and nobody downstream will ever catch it.
+Check employers, dates, fields, named projects, credited co-authors and linked professional handles.
+A person can change fields or earn a degree after years of work. A matching name, photograph or
+unlinked handle cannot settle identity. If conflicting professional details remain unresolved,
+exclude that source. If the intended person is still ambiguous, present the distinguishing
+professional facts and ask the user.

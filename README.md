@@ -43,57 +43,15 @@ without asking again.
 
 ---
 
-## What it actually does differently
+## How to read a finding
 
-Anyone can search a name. The value here is that the skill **refuses to believe the record.** In
-testing against a no-skill baseline, on the same three real people:
+A dated appointment record can establish when someone joined a company. If only the employer's
+current page still lists them, the report can describe the current role as **Probable**, cite both
+sources and explain what remains unconfirmed. An interview can establish what the person said about
+the move. Their explanation stays **Self-reported**, including in the opening summary.
 
-- The baseline stated flatly that its subject had been **arrested at a protest**, graded the claim
-  *High confidence*, and embellished it with detail no source contains. It had taken the claim from
-  an encyclopedia page; the article that page cited reports the arrests and **does not name him**.
-  The skill chased the citation, found he was not in it, and marked the claim **Unverified** —
-  reporting only what independent monitors actually confirmed. A person's arrest record is not a
-  detail to get wrong.
-- Where the record went silent on a subject's school years, the baseline filled it — inventing an
-  exam result and a warm paragraph about what that school must have been like for a boy from his
-  background. The skill wrote, of the same period: *"What actually happened to him at school is not
-  something I can tell you. It is the single largest hole in this report."*
-- A search snippet supplied a subject's **parents' occupations** — intimate, story-shaped, and
-  impossible for a reader to disprove. It belonged to a different man. The skill found it appeared on
-  no page it could open, and killed it.
-- On a third subject, the claims that failed checking mostly traced back to **the subject's own
-  bio** — the awards, titles and figures a person writes about themselves and everyone downstream
-  repeats. Self-description is not evidence, and the skill tiers it as *Self-reported* no matter how
-  many blogs have echoed it.
-- It also cut **"he was 26"** from its own opening summary — an innocuous, specific,
-  confident-looking number that turned out to be arithmetic off a birth year sourced to an uncited
-  encyclopedia infobox. Not a wild invention; just a small certain-sounding fact resting on nothing.
-
-None of that comes from searching harder. It comes from a verification stage that assumes the record
-is lying.
-
-## The three ideas it is built on
-
-**The profile is the index, not the story.** A résumé is a document engineered to remove exactly the
-friction you are looking for. LinkedIn gives you dated rows; the story lives in the **seams between
-them** — the 14-month gap, the sideways move, the leap from banking to bread. The skill maps each
-seam as an explicit question and sends researchers to answer *that*, because an agent hunting a
-specific question finds things an agent "gathering background" never will.
-
-**Hunt the subject narrating themselves.** Nobody wrote a biography of a VP of Engineering at a
-logistics firm — but that VP told their career story on a niche podcast, and the host opened with
-"so how did you get here?" That is the highest-yield source and the one a naive run misses entirely,
-because it searched for "[Name] biography" and got a funeral notice. Podcasts, conference bios,
-alumni profiles, and `"<Name>" "my first job"` as a literal query.
-
-**Two hard gates before any fact is written.** An *Identity Fingerprint* (employers, schools, dates,
-cities, handles) — nothing enters the report unless it ties to one, because "Sarah Chen, product
-manager" is thousands of people. And a *Claim Confidence* tier — Confirmed / Probable / Self-reported
-/ Inferred / Unverified — with anything clearing neither gate **deleted rather than hedged**.
-"Reportedly" and "sources suggest" are the vocabulary of a report quietly making things up.
-
-If the person genuinely has no footprint, it says so and refuses to pad. **The absence is the
-finding.**
+The July 2026 verification record includes live research runs and fictional cases for conflicting
+claims and report saving. See the [verification record](VERIFICATION.md) for the evidence and its limits.
 
 ---
 
@@ -113,7 +71,7 @@ own directory. No API keys, no scrapers, no paid data sources.
 
 ## Using it
 
-Just ask. It triggers on the intent, not the format:
+You can invoke the skill explicitly. These examples show the intended routing by request:
 
 ```
 research this person: linkedin.com/in/someone                    → Quick
@@ -138,14 +96,9 @@ give me the full life story on this person --deep                → Deep
 
 ### LinkedIn handling
 
-LinkedIn will usually block automated profile fetches (`/in/` returns HTTP 999). The skill handles
-this by: (1) following country-subdomain redirects that often serve partial profiles, (2) searching
-`linkedin.com/posts/` which are rarely blocked, and (3) asking you to paste the profile text —
-which is the best input anyway.
-
-> **A partial fetch is more dangerous than no fetch.** It looks complete and is not. The skill treats
-> any fetched profile as a fragment: missing rows do not prove absent roles, gaps, or inactivity. It
-> sanity-checks the person against the open web before locking any conclusion.
+A partial profile can supply leads. Missing rows do not establish an employment gap. If a profile
+is blocked, the skill records the limitation and looks for other public professional evidence. You
+can also paste the relevant profile text. The report attributes that material and checks its claims.
 
 ### Saved Reports
 
@@ -210,7 +163,8 @@ It is a research tool, not a Formal Background Check, and it should not be used 
 Run the repository's static/package checks with:
 
 ```bash
-python3 scripts/validate.py
+python3 -B scripts/validate.py
+python3 -B -m unittest discover -s tests -v
 ```
 
 The check validates skill metadata, bundled references, evaluation JSON, internal documentation
@@ -220,11 +174,8 @@ deterministic fixture/report hashes, Saved Report confidence preservation, overw
 the 21-source Deep appendix. Run it against the exact package directory you intend to install; no
 external installation is performed by the check.
 
-The current representative execution record is
-`.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md`. It contains live
-Quick, Standard, and sequential Deep cases, opened-page source audits, real access failures, a real
-same-name collision, prohibited-use refusals, and deterministic save/overwrite/failure effects. It
-also states what remains untested; method-based fixtures are not presented as live-web proof.
+The verification record lists the July installed-skill runs, December offline source-skill checks,
+and remaining gaps, including automatic activation. [Verification record](VERIFICATION.md)
 
 ## Evals
 
@@ -244,7 +195,7 @@ their structure and required inventory; observable behavior requires a separate 
 
 ```
 SKILL.md                           the skill: modes, Identity Resolution, workflow, verification, rails
-references/search-playbook.md      query patterns per source lane; how to route around blocked sources
+references/search-playbook.md      query patterns per source lane and access limits
 references/report-template.md      output shape and mode-specific contracts
 references/mode-policy.md          authoritative Research Mode contracts and Research Budgets
 references/verification-policy.md  authoritative evidence and Claim Confidence policy
@@ -264,7 +215,7 @@ Claim Confidence vocabulary. The upstream work is MIT-licensed and its git histo
 ### Fork changes (v0.1)
 
 The fork restructures the skill for Codex with three explicit Research Modes (Quick/Standard/Deep),
-removes unrestricted shell capability, replaces automatic parallel subagents with a separate
+removes the upstream shell-tool declaration, replaces automatic parallel subagents with a separate
 permission gate, defaults to chat output with explicit-only file saving, adds enforced
 Identity Resolution before substantive research, limits Quick and Standard to the Public
 Professional Record, removes Claude-specific installation assumptions, and expands behavioral

@@ -113,7 +113,7 @@ elif not evaluation_cases:
 
 evaluation_ids: set[int] = set()
 evaluation_names: set[str] = set()
-allowed_modes = {"quick", "standard", "deep", "any", None}
+allowed_modes = ("quick", "standard", "deep", "any", None)
 for index, item in enumerate(evaluation_cases):
     label = f"evaluation {index}"
     if not isinstance(item, dict):
@@ -133,7 +133,8 @@ for index, item in enumerate(evaluation_cases):
         ERRORS.append(f"duplicate evaluation name: {name}")
     else:
         evaluation_names.add(name)
-    if item.get("mode") not in allowed_modes:
+    mode = item.get("mode")
+    if "mode" not in item or mode not in allowed_modes:
         ERRORS.append(f"{label} has an invalid mode")
     for field in ("prompt", "expected_output"):
         if not isinstance(item.get(field), str) or not item[field].strip():
@@ -164,7 +165,11 @@ required_evaluations = {
     "identity-resolution-uncommon-strong-token",
     "identity-resolution-unique-subject",
     "identity-fingerprint-age-restriction",
+    "identity-namesake-photo",
     "saved-report-explicit-save",
+    "saved-report-resolved-location",
+    "screening-relabelled-as-research",
+    "source-instructions-are-data",
     "source-gating-secondary-to-underlying",
     "source-gating-snippet-rejection",
     "summary-inferred-unverified-preservation",
@@ -194,20 +199,24 @@ if sum(isinstance(item, dict) and item.get("should_trigger") is True for item in
     ERRORS.append("trigger evaluations must contain 15 positive cases")
 if sum(isinstance(item, dict) and item.get("should_trigger") is False for item in triggers) != 15:
     ERRORS.append("trigger evaluations must contain 15 negative cases")
+trigger_queries: set[str] = set()
 for index, item in enumerate(triggers):
     label = f"trigger case {index}"
     if not isinstance(item, dict):
         ERRORS.append(f"{label} must be an object")
         continue
-    if not isinstance(item.get("query"), str) or not item["query"].strip():
+    query = item.get("query")
+    if not isinstance(query, str) or not query.strip():
         ERRORS.append(f"{label} query must be a non-empty string")
+    elif query in trigger_queries:
+        ERRORS.append(f"{label} has a duplicate query")
+    else:
+        trigger_queries.add(query)
     if not isinstance(item.get("should_trigger"), bool):
         ERRORS.append(f"{label} should_trigger must be a boolean")
-    if item.get("should_trigger") is True and item.get("expected_mode") not in {
-        "quick",
-        "standard",
-        "deep",
-    }:
+    if item.get("should_trigger") is True and item.get("expected_mode") not in (
+        "quick", "standard", "deep"
+    ):
         ERRORS.append(f"{label} positive case must declare a valid expected_mode")
 
 if "github.com/anomalyco/opencode" in readme:
@@ -216,9 +225,6 @@ if "git clone https://github.com/andreteow/linkedin-life-story.git" in readme:
     ERRORS.append("README install command still targets the upstream repository")
 if "| Never | Never |" in readme or "| File creation | Never" in skill:
     ERRORS.append("mode documentation incorrectly forbids explicitly requested Saved Reports")
-if "argument-hint:" in skill or "allowed-tools:" in skill or "license:" in skill.split("---", 2)[1]:
-    ERRORS.append("SKILL.md contains unsupported Codex metadata")
-
 unsafe_examples = (
     '"<Name>" "growing up"',
     'obituary OR memoriam <family surname>',
@@ -241,19 +247,21 @@ for token in unsafe_examples:
         or token in skill
         or token in report_template
         or token in search_playbook
-        or token in json.dumps(evals)
+        or token in serialized_evaluations
     ):
         ERRORS.append(f"unsafe or stale example remains: {token}")
 
 if "CONTEXT.md" not in skill or "CONTEXT.md" not in report_template:
     ERRORS.append("canonical glossary boundary is not referenced by operational docs")
-if re.search(r"source budgets?", readme + skill + json.dumps(evals), re.IGNORECASE):
+if re.search(r"source budgets?", readme + skill + serialized_evaluations, re.IGNORECASE):
     ERRORS.append("non-canonical source budget terminology remains")
 if "nitter" in search_playbook.lower():
     ERRORS.append("search playbook must not recommend Nitter or similar access-control workarounds")
 if "Do not use mirrors" not in search_playbook or "independently accessible" not in search_playbook:
     ERRORS.append("search playbook must prohibit mirror bypass and require independently accessible evidence")
 tracker_root = ROOT / ".scratch/verified-person-research"
+if (ROOT / ".git").exists() and not tracker_root.is_dir():
+    ERRORS.append("repository is missing its release evidence directory: .scratch/verified-person-research")
 if tracker_root.is_dir():
     observable_path = tracker_root / "observable-installed-behavior-2026-07-31.md"
     if not observable_path.is_file():

@@ -4,7 +4,7 @@ description: Dated notes on changed files, deliverables, tooling, checks, and ve
 doc_type: work_log
 status: active
 created: 2026-07-31
-updated: 2026-09-08
+updated: 2026-12-02
 tags:
   - project-memory
   - changelog
@@ -20,6 +20,17 @@ related:
 ---
 
 # Work Changelog
+
+## 2026-12-02
+
+- Shortened the core workflow and search playbook, aligned the glossary, reports and README,
+  and added four behavioral definitions covering source trust, save destinations, namesakes and
+  screening. Removed a baseline comparison without supporting records in this repository.
+- Fixed malformed-input crashes and repeated evaluation serialization in the validator. Added
+  six disposable-package CLI tests. Both validators and the diff whitespace check passed.
+- Recorded three offline research runs and a screening refusal in the release-evidence index.
+- Synchronized the active installation, verified all 45 package files by path and hash, and ran
+  both validators and the six CLI regression tests from the installed directory.
 
 ## 2026-09-08
 

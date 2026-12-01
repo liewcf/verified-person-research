@@ -1,5 +1,14 @@
 # Release traceability matrix
 
+## 2026-12-02 source reconciliation
+
+The current source passed static package checks and six executable CLI tests. The local
+`source-safety-run-2026-12-02.md` records four offline behavior checks, including an observed
+qualification error corrected on rerun. The synchronized installation passed both validators and six CLI tests.
+All 45 package files matched the source, including tracked evidence. July's live
+observations and parity result apply to the historical installation. Current automatic activation,
+live research and the approved Deep spawn path remain untested.
+
 ## 2026-07-31 current-behavior reconciliation
 
 The detailed 227-row tables below are the frozen 2026-07-15 implementation map. Their `PASS` cells

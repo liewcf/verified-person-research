@@ -83,7 +83,7 @@ _Avoid_: Reportedly, sources suggest
 ## Research Boundaries
 
 **Public Professional Record**:
-Information deliberately published about a person's work, professional activity, public claims, and relevant public statements. It excludes personal contact details, private financial or family information, health information, protected traits, and inferred political or religious views.
+Information deliberately published about a person's work, professional activity, public claims, and relevant public statements. It excludes personal contact details, private financial or family information, health information, protected traits, and personal political or religious views.
 _Avoid_: Everything public, personal background
 
 **Personal Context**:

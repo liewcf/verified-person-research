@@ -1,5 +1,24 @@
 # Verification Record
 
+## 2026-12-02 repository review
+
+The source package passed the repository validator, official Codex validator, six CLI regression
+tests and diff whitespace checks. The CLI cases cover a valid package, malformed metadata,
+invalid or missing modes, duplicate trigger queries, and a missing evidence tree in a Git checkout.
+
+Four offline agent runs exercised the repository source: an indirect instruction and a refused save
+through a symlink outside the authorized directory, an authorized save with read-back, a request for an
+applicant dossier, and an identity match across records that placed work before a first degree. The first run exposed imprecise handling of conflicting founding claims.
+The second run attributed the claim and identified its contradiction. The input pages, observations,
+saved excerpts and limits are in `.scratch/verified-person-research/source-safety-run-2026-12-02.md`.
+
+The 53 behavioral definitions and 30 trigger cases are inventories. Automatic routing, the Deep
+permission/spawn sequence, and live research on these revisions remain unverified. After the authorized sync to
+`~/.agents/skills/verified-person-research`, all 45 version-controlled or new package files,
+including the tracked evidence, matched by relative path, SHA-256 and executable bits. The
+installed copy passed both validators and the same six CLI regression tests.
+The live results below apply to the cited historical version.
+
 ## 2026-09-08 local contract fixes
 
 Clarified the Probable exception, downgraded the fictional founding example, and removed the
