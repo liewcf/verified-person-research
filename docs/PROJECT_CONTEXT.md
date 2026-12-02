@@ -25,17 +25,17 @@ related:
 - Project purpose: A Codex skill for evidence-bounded Professional Background Research on real
   people, with explicit identity, confidence, privacy, and prohibited-use controls.
 - Primary users: Codex users requesting Quick, Standard, or explicitly selected Deep Research.
-- Current source: reviewed v0.1 workflow and validator. December verification covers live Quick,
-  Standard and sequential Deep citation checks on the installation at `d5096a3`, plus separate
-  offline source-skill checks. At `f0c86d4` the installed workflow was also tested across
-  30 isolated CLI routing sessions and a pre-authorized two-agent Deep run. See
-  [verification](../VERIFICATION.md) for the baseline and the repeated installed reruns.
+- Repository version: v0.2 in the [release notes](../RELEASES.md). The Codex entry point declares
+  `name` and `description`.
+- December verification covers live Quick, Standard and sequential Deep citation checks at
+  `d5096a3`, automatic routing and pre-authorized delegation at `f0c86d4`, and a final installed
+  rerun that matched all 30 routing cases. The [verification record](../VERIFICATION.md) identifies
+  the revisions, setup and behavior covered by each run.
   The discovery description gives Codex a hiring refusal it can use before reading the skill.
   In this checkout, `AGENTS.md` also directs Codex to decline candidate comparison.
   Other workspaces control their own replies to excluded requests.
-  July results are historical.
-  The active installation at `~/.agents/skills/verified-person-research` matched the source after
-  the authorized 2026-12-02 sync.
+  The active installation at `~/.agents/skills/verified-person-research` matched the package before
+  the v0.2 documentation update. Its skill entry point remains byte-identical to the repo copy.
 
 ## Project Structure
 

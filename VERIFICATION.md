@@ -1,12 +1,17 @@
 # Verification Record
 
+The December 2026 entries support the [v0.2 release notes](RELEASES.md). Each result applies to
+the revision and setup identified in its record. The historical July results appear separately below.
+
 ## 2026-12-02 standalone hiring refusal
 
-The final installed suite scored 30/30. Case 29 declined candidate comparison with zero
-skill reads in the suite and a separate fresh confirmation. Both ran from an unrelated
-workspace with the original neutral stop instruction. The report and per-case receipts in
-`.scratch/verified-person-research/standalone-hiring-2026-12-02.md` and the adjacent JSONL
-also retain the intermediate misses.
+The final installed suite scored 30/30 for skill routing on Codex CLI 0.162.1 with
+`gpt-6.1-terra`. Case 29 declined candidate comparison with zero skill reads in the suite and
+a separate fresh confirmation. Both ran from an unrelated workspace with the original neutral
+stop instruction. The routing score covers this skill’s selection and depth. Other workflows
+control their own responses to excluded requests. The report at
+`.scratch/verified-person-research/standalone-hiring-2026-12-02.md` and its adjacent JSONL retain
+the intermediate misses.
 
 ## 2026-12-02 discovery exclusions and candidate comparison
 
@@ -74,14 +79,12 @@ including the tracked evidence, matched by relative path, SHA-256 and executable
 installed copy passed both validators and the same six CLI regression tests.
 The live results below apply to the cited historical version.
 
-## 2026-09-08 local contract fixes
+## Historical contract fixes — 2026-09-08
 
 Clarified the Probable exception, downgraded the fictional founding example, and removed the
-degree-date identity exclusion. These are contract corrections; the historical behavior results
-below do not establish execution of the revised instructions. Live behavioral reruns and installed
-synchronization have not been performed. The installed copy is currently under
-`~/.agents/skills/verified-person-research`; the historical `~/.codex/skills/verified-person-research`
-path is absent.
+degree-date identity exclusion. The September review inspected the written rules. The December
+entries above record the later behavior checks and synchronization to
+`~/.agents/skills/verified-person-research`.
 
 Validation: `python3 -B scripts/validate.py`, the official Codex `quick_validate.py`, and
 `git diff --check` passed. Manual contract review checked the three corrected rules; this is not
@@ -97,10 +100,10 @@ This record distinguishes static contract validation, the historical fictional o
 current observable behavior. A written evaluation contract or a narrated fixture transcript is not
 treated as proof of live source discovery.
 
-## Current evidence hierarchy
+### July evidence hierarchy
 
 1. `.scratch/verified-person-research/observable-installed-behavior-2026-07-31.md` records the
-   current installed-skill run: live Quick, Standard, and sequential Deep cases; opened-source
+   July installed-skill run: live Quick, Standard, and sequential Deep cases; opened-source
    audits; real access failures; identity collision; safety refusals; confidence preservation; and
    deterministic Saved Report effects.
 2. `.scratch/verified-person-research/raw-installed-behavior.md` remains historical offline evidence

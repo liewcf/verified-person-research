@@ -4,8 +4,8 @@ A [Codex](https://openai.com/codex/) skill for Professional Background Research.
 it a LinkedIn URL — or just a name and where someone works — and it returns a cited, evidence-bounded
 account of who they are and how they got here.
 
-The canonical product terminology and research boundaries are defined in `CONTEXT.md`; this README
-describes how the packaged skill applies them.
+This README covers v0.2. See the [release notes](RELEASES.md) for changes and the
+[research glossary](CONTEXT.md) for terminology and scope.
 
 ```
 > who is this person? https://www.linkedin.com/in/someone/
@@ -50,14 +50,14 @@ current page still lists them, the report can describe the current role as **Pro
 sources and explain what remains unconfirmed. An interview can establish what the person said about
 the move. Their explanation stays **Self-reported**, including in the opening summary.
 
-The July 2026 verification record includes live research runs and fictional cases for conflicting
-claims and report saving. See the [verification record](VERIFICATION.md) for the evidence and its limits.
+The verification record includes live citation checks and fictional cases for conflicting claims
+and report saving. [Verification record](VERIFICATION.md)
 
 ---
 
 ## Install
 
-Requires a Codex-compatible agent with `WebSearch` and `WebFetch` capabilities.
+Requires a Codex-compatible agent that can search the public web and open source pages.
 
 ```bash
 git clone https://github.com/liewcf/verified-person-research.git \
@@ -107,7 +107,7 @@ Reports are returned in chat by default. No file is created unless you explicitl
 When you do:
 
 - Default location: `research/people/<firstname-lastname>.md` in the current project
-- Custom paths are honored when safe and authorized
+- Custom paths are resolved before writing and must stay within the authorized destination
 - Existing reports are never overwritten without your approval
 - The exact saved path is always returned
 
@@ -133,9 +133,9 @@ When you do:
 - Formal Background Checks, applicant screening or comparison, and suitability scoring
 - Investment recommendations
 
-In this repository, Codex also follows the hiring rule in `AGENTS.md` before selecting a skill.
-It can help write role criteria or interview questions from the job requirements alone.
-Other projects control their own intake instructions.
+The discovery description asks Codex to decline candidate comparison before opening the skill.
+This repository has a separate hiring rule and permits help with role criteria or interview
+questions using the job requirements alone. Other projects control their own intake instructions.
 
 ### Controversies
 
@@ -169,18 +169,23 @@ Run the repository's static/package checks with:
 
 ```bash
 python3 -B scripts/validate.py
+python3 -B ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py .
 python3 -B -m unittest discover -s tests -v
+git diff --check
 ```
 
-The check validates skill metadata, bundled references, evaluation JSON, internal documentation
+The official Codex validator requires a Python interpreter with PyYAML installed.
+
+The repository validator checks skill metadata, bundled references, evaluation JSON, internal documentation
 contracts, and the absence of removed upstream/runtime assumptions. In a repository checkout with
 the tracked `.scratch/verified-person-research/` evidence tree, it also verifies the current
 deterministic fixture/report hashes, Saved Report confidence preservation, overwrite sentinel, and
 the 21-source Deep appendix. Run it against the exact package directory you intend to install; no
 external installation is performed by the check.
 
-The verification record covers the December citation checks, all 30 automatic routing cases,
-the two-agent Deep run, offline fixtures and historical results. [Verification record](VERIFICATION.md)
+The final December installed run matched all 30 routing cases on the tested Codex CLI and model.
+The verification record also covers live citation checks, the pre-authorized two-agent Deep run,
+and offline fixtures. [Verification record](VERIFICATION.md)
 
 ## Evals
 

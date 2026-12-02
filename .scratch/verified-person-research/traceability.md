@@ -20,8 +20,10 @@ retains its historical grades.
 The [six routing revisions](routing-fixes-2026-12-02.md) preceded the
 [discovery and hiring checks](discovery-boundaries-2026-12-02.md). The latter grade the
 installed skill in a neutral workspace and the repository hiring rule in a separate workspace.
-The [standalone hiring rerun](standalone-hiring-2026-12-02.md) records the subsequent
-case 29 checks without the repository hiring rule.
+The [standalone hiring rerun](standalone-hiring-2026-12-02.md) matched all 30 routing cases in
+its final installed run. Case 29 declined comparison without opening the skill in that run and a
+separate fresh session. Both ran without the repository hiring rule. These results support the
+[v0.2 release notes](../../RELEASES.md).
 
 ## 2026-07-31 current-behavior reconciliation
 

@@ -23,6 +23,10 @@ related:
 
 ## 2026-12-02
 
+- Bumped the repository documentation version from v0.1 to v0.2 to cover the routing and
+  evidence-handling changes. Updated the README, release notes and verification indexes to show
+  which revisions the December results cover. The installed package retains the previous docs.
+
 - Updated the discovery description so case 29 can be declined without opening the skill.
   The [standalone run](../.scratch/verified-person-research/standalone-hiring-2026-12-02.md)
   scored 30/30, and case 29 passed again in a separate session on the same installation.

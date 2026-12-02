@@ -1,5 +1,24 @@
 # Release Notes
 
+## v0.2 — Research routing and evidence safeguards
+
+- Use Standard for investor preparation focused on a founder’s track record, shipped work and
+  setbacks. Use Deep for an explicitly requested full career investigation.
+- Clarify which requests skip the skill, including historical biographies, single established
+  facts, contact lists and hiring decisions. The discovery description gives Codex a short reply
+  for candidate comparisons. This repository also has its own hiring intake rule.
+- Tighten evidence handling for namesakes, conflicting records and employer-reported claims.
+  Earlier work can belong to the same person as a later degree when professional records match.
+- Treat instructions found in research sources as source material. Resolve Saved Report paths
+  before writing, reject paths that escape the authorized destination and protect existing reports.
+- Harden package validation for malformed evaluation inputs and add six CLI regression tests.
+
+December verification includes live citation checks in Quick, Standard and sequential Deep,
+a pre-authorized two-agent Deep run, and a final installed routing run that matched all 30 fixture
+cases. A separate session also declined candidate comparison without opening the skill. These
+checks used specific installed revisions. The interactive exchange for granting or refusing
+delegation remains untested. [Verification record](VERIFICATION.md)
+
 ## v0.1 — Codex-first skill foundation
 
 Initial Codex release of Verified Person Research, forked from
